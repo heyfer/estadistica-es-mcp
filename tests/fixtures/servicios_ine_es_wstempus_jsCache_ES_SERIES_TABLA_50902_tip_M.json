@@ -1,0 +1,1725 @@
+{
+  "url": "https://servicios.ine.es/wstempus/jsCache/ES/SERIES_TABLA/50902?tip=M",
+  "retrieved_at": "2026-12-04T13:23:01.121679+00:00",
+  "status": 200,
+  "etag": "\"1796390581:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ\"",
+  "last_modified": "Fri, 04 Dec 2026 13:22:58 GMT",
+  "body": [
+    {
+      "Id": 251852,
+      "COD": "IPC251852",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Índice general. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304092,
+          "FK_Variable": 762,
+          "Nombre": "Índice general",
+          "Codigo": "00"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251855,
+      "COD": "IPC251855",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Índice general. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304092,
+          "FK_Variable": 762,
+          "Nombre": "Índice general",
+          "Codigo": "00"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251856,
+      "COD": "IPC251856",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Índice general. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304092,
+          "FK_Variable": 762,
+          "Nombre": "Índice general",
+          "Codigo": "00"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251858,
+      "COD": "IPC251858",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Índice general. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304092,
+          "FK_Variable": 762,
+          "Nombre": "Índice general",
+          "Codigo": "00"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251859,
+      "COD": "IPC251859",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Alimentos y bebidas no alcohólicas. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304093,
+          "FK_Variable": 762,
+          "Nombre": "Alimentos y bebidas no alcohólicas",
+          "Codigo": "01"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251861,
+      "COD": "IPC251861",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Alimentos y bebidas no alcohólicas. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304093,
+          "FK_Variable": 762,
+          "Nombre": "Alimentos y bebidas no alcohólicas",
+          "Codigo": "01"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251862,
+      "COD": "IPC251862",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Alimentos y bebidas no alcohólicas. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304093,
+          "FK_Variable": 762,
+          "Nombre": "Alimentos y bebidas no alcohólicas",
+          "Codigo": "01"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251863,
+      "COD": "IPC251863",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Alimentos y bebidas no alcohólicas. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304093,
+          "FK_Variable": 762,
+          "Nombre": "Alimentos y bebidas no alcohólicas",
+          "Codigo": "01"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251864,
+      "COD": "IPC251864",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Bebidas alcohólicas y tabaco. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304094,
+          "FK_Variable": 762,
+          "Nombre": "Bebidas alcohólicas y tabaco",
+          "Codigo": "02"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251866,
+      "COD": "IPC251866",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Bebidas alcohólicas y tabaco. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304094,
+          "FK_Variable": 762,
+          "Nombre": "Bebidas alcohólicas y tabaco",
+          "Codigo": "02"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251867,
+      "COD": "IPC251867",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Bebidas alcohólicas y tabaco. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304094,
+          "FK_Variable": 762,
+          "Nombre": "Bebidas alcohólicas y tabaco",
+          "Codigo": "02"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251868,
+      "COD": "IPC251868",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Bebidas alcohólicas y tabaco. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304094,
+          "FK_Variable": 762,
+          "Nombre": "Bebidas alcohólicas y tabaco",
+          "Codigo": "02"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251869,
+      "COD": "IPC251869",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Vestido y calzado. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304095,
+          "FK_Variable": 762,
+          "Nombre": "Vestido y calzado",
+          "Codigo": "03"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251871,
+      "COD": "IPC251871",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Vestido y calzado. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304095,
+          "FK_Variable": 762,
+          "Nombre": "Vestido y calzado",
+          "Codigo": "03"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251872,
+      "COD": "IPC251872",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Vestido y calzado. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304095,
+          "FK_Variable": 762,
+          "Nombre": "Vestido y calzado",
+          "Codigo": "03"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251873,
+      "COD": "IPC251873",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Vestido y calzado. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304095,
+          "FK_Variable": 762,
+          "Nombre": "Vestido y calzado",
+          "Codigo": "03"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251874,
+      "COD": "IPC251874",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304096,
+          "FK_Variable": 762,
+          "Nombre": "Vivienda, agua, electricidad, gas y otros combustibles",
+          "Codigo": "04"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251876,
+      "COD": "IPC251876",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304096,
+          "FK_Variable": 762,
+          "Nombre": "Vivienda, agua, electricidad, gas y otros combustibles",
+          "Codigo": "04"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251877,
+      "COD": "IPC251877",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304096,
+          "FK_Variable": 762,
+          "Nombre": "Vivienda, agua, electricidad, gas y otros combustibles",
+          "Codigo": "04"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251878,
+      "COD": "IPC251878",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304096,
+          "FK_Variable": 762,
+          "Nombre": "Vivienda, agua, electricidad, gas y otros combustibles",
+          "Codigo": "04"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251879,
+      "COD": "IPC251879",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304097,
+          "FK_Variable": 762,
+          "Nombre": "Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar",
+          "Codigo": "05"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251881,
+      "COD": "IPC251881",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304097,
+          "FK_Variable": 762,
+          "Nombre": "Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar",
+          "Codigo": "05"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251882,
+      "COD": "IPC251882",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304097,
+          "FK_Variable": 762,
+          "Nombre": "Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar",
+          "Codigo": "05"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251883,
+      "COD": "IPC251883",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304097,
+          "FK_Variable": 762,
+          "Nombre": "Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar",
+          "Codigo": "05"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251884,
+      "COD": "IPC251884",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Sanidad. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304098,
+          "FK_Variable": 762,
+          "Nombre": "Sanidad",
+          "Codigo": "06"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251886,
+      "COD": "IPC251886",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Sanidad. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304098,
+          "FK_Variable": 762,
+          "Nombre": "Sanidad",
+          "Codigo": "06"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251887,
+      "COD": "IPC251887",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Sanidad. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304098,
+          "FK_Variable": 762,
+          "Nombre": "Sanidad",
+          "Codigo": "06"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251888,
+      "COD": "IPC251888",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Sanidad. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304098,
+          "FK_Variable": 762,
+          "Nombre": "Sanidad",
+          "Codigo": "06"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251889,
+      "COD": "IPC251889",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Transporte. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304099,
+          "FK_Variable": 762,
+          "Nombre": "Transporte",
+          "Codigo": "07"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251891,
+      "COD": "IPC251891",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Transporte. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304099,
+          "FK_Variable": 762,
+          "Nombre": "Transporte",
+          "Codigo": "07"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251892,
+      "COD": "IPC251892",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Transporte. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304099,
+          "FK_Variable": 762,
+          "Nombre": "Transporte",
+          "Codigo": "07"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251893,
+      "COD": "IPC251893",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Transporte. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304099,
+          "FK_Variable": 762,
+          "Nombre": "Transporte",
+          "Codigo": "07"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251894,
+      "COD": "IPC251894",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Comunicaciones. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304100,
+          "FK_Variable": 762,
+          "Nombre": "Comunicaciones",
+          "Codigo": "08"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251896,
+      "COD": "IPC251896",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Comunicaciones. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304100,
+          "FK_Variable": 762,
+          "Nombre": "Comunicaciones",
+          "Codigo": "08"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251897,
+      "COD": "IPC251897",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Comunicaciones. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304100,
+          "FK_Variable": 762,
+          "Nombre": "Comunicaciones",
+          "Codigo": "08"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251898,
+      "COD": "IPC251898",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Comunicaciones. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304100,
+          "FK_Variable": 762,
+          "Nombre": "Comunicaciones",
+          "Codigo": "08"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251899,
+      "COD": "IPC251899",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Ocio y cultura. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304101,
+          "FK_Variable": 762,
+          "Nombre": "Ocio y cultura",
+          "Codigo": "09"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251901,
+      "COD": "IPC251901",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Ocio y cultura. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304101,
+          "FK_Variable": 762,
+          "Nombre": "Ocio y cultura",
+          "Codigo": "09"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251902,
+      "COD": "IPC251902",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Ocio y cultura. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304101,
+          "FK_Variable": 762,
+          "Nombre": "Ocio y cultura",
+          "Codigo": "09"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251903,
+      "COD": "IPC251903",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Ocio y cultura. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304101,
+          "FK_Variable": 762,
+          "Nombre": "Ocio y cultura",
+          "Codigo": "09"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251904,
+      "COD": "IPC251904",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Enseñanza. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304102,
+          "FK_Variable": 762,
+          "Nombre": "Enseñanza",
+          "Codigo": "10"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251906,
+      "COD": "IPC251906",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Enseñanza. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304102,
+          "FK_Variable": 762,
+          "Nombre": "Enseñanza",
+          "Codigo": "10"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251840,
+      "COD": "IPC251840",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Enseñanza. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304102,
+          "FK_Variable": 762,
+          "Nombre": "Enseñanza",
+          "Codigo": "10"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251841,
+      "COD": "IPC251841",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Enseñanza. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304102,
+          "FK_Variable": 762,
+          "Nombre": "Enseñanza",
+          "Codigo": "10"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251842,
+      "COD": "IPC251842",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Restaurantes y hoteles. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304103,
+          "FK_Variable": 762,
+          "Nombre": "Restaurantes y hoteles",
+          "Codigo": "11"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251844,
+      "COD": "IPC251844",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Restaurantes y hoteles. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304103,
+          "FK_Variable": 762,
+          "Nombre": "Restaurantes y hoteles",
+          "Codigo": "11"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251845,
+      "COD": "IPC251845",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Restaurantes y hoteles. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304103,
+          "FK_Variable": 762,
+          "Nombre": "Restaurantes y hoteles",
+          "Codigo": "11"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251846,
+      "COD": "IPC251846",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Restaurantes y hoteles. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304103,
+          "FK_Variable": 762,
+          "Nombre": "Restaurantes y hoteles",
+          "Codigo": "11"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    },
+    {
+      "Id": 251847,
+      "COD": "IPC251847",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Otros bienes y servicios. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304104,
+          "FK_Variable": 762,
+          "Nombre": "Otros bienes y servicios",
+          "Codigo": "12"
+        },
+        {
+          "Id": 83,
+          "FK_Variable": 3,
+          "Nombre": "Índice",
+          "Codigo": "0"
+        }
+      ]
+    },
+    {
+      "Id": 251849,
+      "COD": "IPC251849",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Otros bienes y servicios. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304104,
+          "FK_Variable": 762,
+          "Nombre": "Otros bienes y servicios",
+          "Codigo": "12"
+        },
+        {
+          "Id": 84,
+          "FK_Variable": 3,
+          "Nombre": "Variación mensual",
+          "Codigo": "1"
+        }
+      ]
+    },
+    {
+      "Id": 251850,
+      "COD": "IPC251850",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Otros bienes y servicios. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304104,
+          "FK_Variable": 762,
+          "Nombre": "Otros bienes y servicios",
+          "Codigo": "12"
+        },
+        {
+          "Id": 74,
+          "FK_Variable": 3,
+          "Nombre": "Variación anual",
+          "Codigo": "2"
+        }
+      ]
+    },
+    {
+      "Id": 251851,
+      "COD": "IPC251851",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Otros bienes y servicios. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 135,
+      "MetaData": [
+        {
+          "Id": 16473,
+          "FK_Variable": 349,
+          "Nombre": "Nacional",
+          "Codigo": "00",
+          "Nota": "Codficación para el CERTI"
+        },
+        {
+          "Id": 304104,
+          "FK_Variable": 762,
+          "Nombre": "Otros bienes y servicios",
+          "Codigo": "12"
+        },
+        {
+          "Id": 87,
+          "FK_Variable": 3,
+          "Nombre": "Variación en lo que va de año",
+          "Codigo": "5"
+        }
+      ]
+    }
+  ]
+}

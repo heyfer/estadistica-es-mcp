@@ -1,0 +1,153 @@
+{
+  "url": "https://servicios.ine.es/wstempus/jsCache/ES/SERIES_TABLA/24080",
+  "retrieved_at": "2026-12-04T13:28:56.554018+00:00",
+  "status": 200,
+  "etag": "\"1796390936:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ\"",
+  "last_modified": "Fri, 04 Dec 2026 13:28:53 GMT",
+  "body": [
+    {
+      "Id": 251859,
+      "COD": "IPC251859",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Alimentos y bebidas no alcohólicas. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251864,
+      "COD": "IPC251864",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Bebidas alcohólicas y tabaco. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251869,
+      "COD": "IPC251869",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Vestido y calzado. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251874,
+      "COD": "IPC251874",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251879,
+      "COD": "IPC251879",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251884,
+      "COD": "IPC251884",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Sanidad. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251889,
+      "COD": "IPC251889",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Transporte. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251894,
+      "COD": "IPC251894",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Comunicaciones. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251899,
+      "COD": "IPC251899",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Ocio y cultura. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251904,
+      "COD": "IPC251904",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Enseñanza. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251842,
+      "COD": "IPC251842",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Restaurantes y hoteles. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    },
+    {
+      "Id": 251847,
+      "COD": "IPC251847",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Otros bienes y servicios. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 90,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    }
+  ]
+}

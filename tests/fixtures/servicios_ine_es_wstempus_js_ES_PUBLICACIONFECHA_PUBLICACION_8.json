@@ -1,0 +1,2953 @@
+{
+  "url": "https://servicios.ine.es/wstempus/js/ES/PUBLICACIONFECHA_PUBLICACION/8",
+  "retrieved_at": "2026-12-04T13:17:10.169506+00:00",
+  "status": 200,
+  "etag": "\"1796390230:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ\"",
+  "last_modified": "Fri, 04 Dec 2026 13:17:08 GMT",
+  "body": [
+    {
+      "Id": 89,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2010",
+      "Fecha": 1294992000000,
+      "FK_Periodo": 12,
+      "Anyo": 2010
+    },
+    {
+      "Id": 91,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2011",
+      "Fecha": 1297756800000,
+      "FK_Periodo": 1,
+      "Anyo": 2011
+    },
+    {
+      "Id": 93,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2011",
+      "Fecha": 1299830400000,
+      "FK_Periodo": 2,
+      "Anyo": 2011
+    },
+    {
+      "Id": 95,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2011",
+      "Fecha": 1302591600000,
+      "FK_Periodo": 3,
+      "Anyo": 2011
+    },
+    {
+      "Id": 97,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2011",
+      "Fecha": 1305183600000,
+      "FK_Periodo": 4,
+      "Anyo": 2011
+    },
+    {
+      "Id": 99,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2011",
+      "Fecha": 1308034800000,
+      "FK_Periodo": 5,
+      "Anyo": 2011
+    },
+    {
+      "Id": 101,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2011",
+      "Fecha": 1310540400000,
+      "FK_Periodo": 6,
+      "Anyo": 2011
+    },
+    {
+      "Id": 103,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2011",
+      "Fecha": 1313132400000,
+      "FK_Periodo": 7,
+      "Anyo": 2011
+    },
+    {
+      "Id": 105,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2011",
+      "Fecha": 1315897200000,
+      "FK_Periodo": 8,
+      "Anyo": 2011
+    },
+    {
+      "Id": 107,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2011",
+      "Fecha": 1318316400000,
+      "FK_Periodo": 9,
+      "Anyo": 2011
+    },
+    {
+      "Id": 109,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2011",
+      "Fecha": 1321344000000,
+      "FK_Periodo": 10,
+      "Anyo": 2011
+    },
+    {
+      "Id": 111,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2011",
+      "Fecha": 1323849600000,
+      "FK_Periodo": 11,
+      "Anyo": 2011
+    },
+    {
+      "Id": 202,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2010",
+      "Fecha": 1292400000000,
+      "FK_Periodo": 11,
+      "Anyo": 2010
+    },
+    {
+      "Id": 484,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2011",
+      "Fecha": 1326441600000,
+      "FK_Periodo": 12,
+      "Anyo": 2011
+    },
+    {
+      "Id": 485,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2012",
+      "Fecha": 1329292800000,
+      "FK_Periodo": 1,
+      "Anyo": 2012
+    },
+    {
+      "Id": 486,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2012",
+      "Fecha": 1331625600000,
+      "FK_Periodo": 2,
+      "Anyo": 2012
+    },
+    {
+      "Id": 487,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2012",
+      "Fecha": 1334300400000,
+      "FK_Periodo": 3,
+      "Anyo": 2012
+    },
+    {
+      "Id": 488,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2012",
+      "Fecha": 1336719600000,
+      "FK_Periodo": 4,
+      "Anyo": 2012
+    },
+    {
+      "Id": 489,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2012",
+      "Fecha": 1339570800000,
+      "FK_Periodo": 5,
+      "Anyo": 2012
+    },
+    {
+      "Id": 490,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2012",
+      "Fecha": 1342162800000,
+      "FK_Periodo": 6,
+      "Anyo": 2012
+    },
+    {
+      "Id": 491,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2012",
+      "Fecha": 1344927600000,
+      "FK_Periodo": 7,
+      "Anyo": 2012
+    },
+    {
+      "Id": 492,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2012",
+      "Fecha": 1347433200000,
+      "FK_Periodo": 8,
+      "Anyo": 2012
+    },
+    {
+      "Id": 493,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2012",
+      "Fecha": 1349938800000,
+      "FK_Periodo": 9,
+      "Anyo": 2012
+    },
+    {
+      "Id": 494,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2012",
+      "Fecha": 1352793600000,
+      "FK_Periodo": 10,
+      "Anyo": 2012
+    },
+    {
+      "Id": 495,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2012",
+      "Fecha": 1355385600000,
+      "FK_Periodo": 11,
+      "Anyo": 2012
+    },
+    {
+      "Id": 1069,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2012",
+      "Fecha": 1358236800000,
+      "FK_Periodo": 12,
+      "Anyo": 2012
+    },
+    {
+      "Id": 1070,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2013",
+      "Fecha": 1360915200000,
+      "FK_Periodo": 1,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1071,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2013",
+      "Fecha": 1363161600000,
+      "FK_Periodo": 2,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1072,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2013",
+      "Fecha": 1365750000000,
+      "FK_Periodo": 3,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1073,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2013",
+      "Fecha": 1368514800000,
+      "FK_Periodo": 4,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1074,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2013",
+      "Fecha": 1371020400000,
+      "FK_Periodo": 5,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1075,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2013",
+      "Fecha": 1373612400000,
+      "FK_Periodo": 6,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1076,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2013",
+      "Fecha": 1376377200000,
+      "FK_Periodo": 7,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1077,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2013",
+      "Fecha": 1378969200000,
+      "FK_Periodo": 8,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1078,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2013",
+      "Fecha": 1381474800000,
+      "FK_Periodo": 9,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1079,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2013",
+      "Fecha": 1384329600000,
+      "FK_Periodo": 10,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1080,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2013",
+      "Fecha": 1386921600000,
+      "FK_Periodo": 11,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1720,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2013",
+      "Fecha": 1389772800000,
+      "FK_Periodo": 12,
+      "Anyo": 2013
+    },
+    {
+      "Id": 1721,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2014",
+      "Fecha": 1392364800000,
+      "FK_Periodo": 1,
+      "Anyo": 2014
+    },
+    {
+      "Id": 1722,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2014",
+      "Fecha": 1394611200000,
+      "FK_Periodo": 2,
+      "Anyo": 2014
+    },
+    {
+      "Id": 1723,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2014",
+      "Fecha": 1397199600000,
+      "FK_Periodo": 3,
+      "Anyo": 2014
+    },
+    {
+      "Id": 1724,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2014",
+      "Fecha": 1400050800000,
+      "FK_Periodo": 4,
+      "Anyo": 2014
+    },
+    {
+      "Id": 1725,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2014",
+      "Fecha": 1402642800000,
+      "FK_Periodo": 5,
+      "Anyo": 2014
+    },
+    {
+      "Id": 1726,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2014",
+      "Fecha": 1405062000000,
+      "FK_Periodo": 6,
+      "Anyo": 2014
+    },
+    {
+      "Id": 1727,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2014",
+      "Fecha": 1407913200000,
+      "FK_Periodo": 7,
+      "Anyo": 2014
+    },
+    {
+      "Id": 1728,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2014",
+      "Fecha": 1410505200000,
+      "FK_Periodo": 8,
+      "Anyo": 2014
+    },
+    {
+      "Id": 1729,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2014",
+      "Fecha": 1413270000000,
+      "FK_Periodo": 9,
+      "Anyo": 2014
+    },
+    {
+      "Id": 1730,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2014",
+      "Fecha": 1415865600000,
+      "FK_Periodo": 10,
+      "Anyo": 2014
+    },
+    {
+      "Id": 1731,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2014",
+      "Fecha": 1418371200000,
+      "FK_Periodo": 11,
+      "Anyo": 2014
+    },
+    {
+      "Id": 2174,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2014",
+      "Fecha": 1421308800000,
+      "FK_Periodo": 12,
+      "Anyo": 2014
+    },
+    {
+      "Id": 2337,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2015",
+      "Fecha": 1423814400000,
+      "FK_Periodo": 1,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2338,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2015",
+      "Fecha": 1426147200000,
+      "FK_Periodo": 2,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2339,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2015",
+      "Fecha": 1428994800000,
+      "FK_Periodo": 3,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2340,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2015",
+      "Fecha": 1431500400000,
+      "FK_Periodo": 4,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2341,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2015",
+      "Fecha": 1434092400000,
+      "FK_Periodo": 5,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2342,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2015",
+      "Fecha": 1436857200000,
+      "FK_Periodo": 6,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2343,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2015",
+      "Fecha": 1439449200000,
+      "FK_Periodo": 7,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2344,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2015",
+      "Fecha": 1441954800000,
+      "FK_Periodo": 8,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2345,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2015",
+      "Fecha": 1444806000000,
+      "FK_Periodo": 9,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2346,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2015",
+      "Fecha": 1447401600000,
+      "FK_Periodo": 10,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2347,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2015",
+      "Fecha": 1450166400000,
+      "FK_Periodo": 11,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2497,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2015",
+      "Fecha": 1425024000000,
+      "FK_Periodo": 2,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2513,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2015",
+      "Fecha": 1427698800000,
+      "FK_Periodo": 3,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2514,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2015",
+      "Fecha": 1430377200000,
+      "FK_Periodo": 4,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2515,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2015",
+      "Fecha": 1432882800000,
+      "FK_Periodo": 5,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2516,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2015",
+      "Fecha": 1435561200000,
+      "FK_Periodo": 6,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2517,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2015",
+      "Fecha": 1438239600000,
+      "FK_Periodo": 7,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2518,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2015",
+      "Fecha": 1440745200000,
+      "FK_Periodo": 8,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2519,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2015",
+      "Fecha": 1443510000000,
+      "FK_Periodo": 9,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2520,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2015",
+      "Fecha": 1446105600000,
+      "FK_Periodo": 10,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2521,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2015",
+      "Fecha": 1448611200000,
+      "FK_Periodo": 11,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2522,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2015",
+      "Fecha": 1451462400000,
+      "FK_Periodo": 12,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2535,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Enero 2015",
+      "Fecha": 1422604800000,
+      "FK_Periodo": 1,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2885,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2015",
+      "Fecha": 1452844800000,
+      "FK_Periodo": 12,
+      "Anyo": 2015
+    },
+    {
+      "Id": 2886,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Enero 2016",
+      "Fecha": 1454054400000,
+      "FK_Periodo": 1,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2887,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2016",
+      "Fecha": 1455264000000,
+      "FK_Periodo": 1,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2888,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2016",
+      "Fecha": 1456473600000,
+      "FK_Periodo": 2,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2889,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2016",
+      "Fecha": 1457683200000,
+      "FK_Periodo": 2,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2890,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2016",
+      "Fecha": 1459407600000,
+      "FK_Periodo": 3,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2891,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2016",
+      "Fecha": 1460530800000,
+      "FK_Periodo": 3,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2892,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2016",
+      "Fecha": 1461826800000,
+      "FK_Periodo": 4,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2893,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2016",
+      "Fecha": 1463122800000,
+      "FK_Periodo": 4,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2894,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2016",
+      "Fecha": 1464591600000,
+      "FK_Periodo": 5,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2895,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2016",
+      "Fecha": 1465887600000,
+      "FK_Periodo": 5,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2896,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2016",
+      "Fecha": 1467183600000,
+      "FK_Periodo": 6,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2897,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2016",
+      "Fecha": 1468393200000,
+      "FK_Periodo": 6,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2898,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2016",
+      "Fecha": 1469775600000,
+      "FK_Periodo": 7,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2899,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2016",
+      "Fecha": 1470985200000,
+      "FK_Periodo": 7,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2900,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2016",
+      "Fecha": 1472540400000,
+      "FK_Periodo": 8,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2901,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2016",
+      "Fecha": 1473750000000,
+      "FK_Periodo": 8,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2902,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2016",
+      "Fecha": 1475132400000,
+      "FK_Periodo": 9,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2903,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2016",
+      "Fecha": 1476428400000,
+      "FK_Periodo": 9,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2904,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2016",
+      "Fecha": 1477638000000,
+      "FK_Periodo": 10,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2905,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2016",
+      "Fecha": 1479196800000,
+      "FK_Periodo": 10,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2906,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2016",
+      "Fecha": 1480406400000,
+      "FK_Periodo": 11,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2907,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2016",
+      "Fecha": 1481616000000,
+      "FK_Periodo": 11,
+      "Anyo": 2016
+    },
+    {
+      "Id": 2908,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2016",
+      "Fecha": 1483084800000,
+      "FK_Periodo": 12,
+      "Anyo": 2016
+    },
+    {
+      "Id": 3276,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2016",
+      "Fecha": 1484294400000,
+      "FK_Periodo": 12,
+      "Anyo": 2016
+    },
+    {
+      "Id": 3277,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance Enero 2017",
+      "Fecha": 1485849600000,
+      "FK_Periodo": 1,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3549,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2017",
+      "Fecha": 1487145600000,
+      "FK_Periodo": 1,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3550,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2017",
+      "Fecha": 1489478400000,
+      "FK_Periodo": 2,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3551,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2017",
+      "Fecha": 1491980400000,
+      "FK_Periodo": 3,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3552,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2017",
+      "Fecha": 1494572400000,
+      "FK_Periodo": 4,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3553,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2017",
+      "Fecha": 1497337200000,
+      "FK_Periodo": 5,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3554,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2017",
+      "Fecha": 1499929200000,
+      "FK_Periodo": 6,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3555,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2017",
+      "Fecha": 1502434800000,
+      "FK_Periodo": 7,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3556,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2017",
+      "Fecha": 1505286000000,
+      "FK_Periodo": 8,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3557,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2017",
+      "Fecha": 1507705200000,
+      "FK_Periodo": 9,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3558,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2017",
+      "Fecha": 1510646400000,
+      "FK_Periodo": 10,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3559,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2017",
+      "Fecha": 1513238400000,
+      "FK_Periodo": 11,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3571,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance Febrero 2017",
+      "Fecha": 1488182400000,
+      "FK_Periodo": 2,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3572,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2017",
+      "Fecha": 1490857200000,
+      "FK_Periodo": 3,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3573,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2017",
+      "Fecha": 1493276400000,
+      "FK_Periodo": 4,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3574,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2017",
+      "Fecha": 1496127600000,
+      "FK_Periodo": 5,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3575,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2017",
+      "Fecha": 1498719600000,
+      "FK_Periodo": 6,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3576,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2017",
+      "Fecha": 1501225200000,
+      "FK_Periodo": 7,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3577,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2017",
+      "Fecha": 1504076400000,
+      "FK_Periodo": 8,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3578,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2017",
+      "Fecha": 1506582000000,
+      "FK_Periodo": 9,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3579,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2017",
+      "Fecha": 1509350400000,
+      "FK_Periodo": 10,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3580,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2017",
+      "Fecha": 1511942400000,
+      "FK_Periodo": 11,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3581,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2017",
+      "Fecha": 1514534400000,
+      "FK_Periodo": 12,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3863,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2017",
+      "Fecha": 1487592000000,
+      "FK_Periodo": 1,
+      "Anyo": 2017
+    },
+    {
+      "Id": 3864,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2017",
+      "Fecha": 1487671200000,
+      "FK_Periodo": 1,
+      "Anyo": 2017
+    },
+    {
+      "Id": 4031,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2017",
+      "Fecha": 1515744000000,
+      "FK_Periodo": 12,
+      "Anyo": 2017
+    },
+    {
+      "Id": 4047,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Enero 2018",
+      "Fecha": 1517385600000,
+      "FK_Periodo": 1,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4084,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2018",
+      "Fecha": 1518681600000,
+      "FK_Periodo": 1,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4085,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2018",
+      "Fecha": 1519718400000,
+      "FK_Periodo": 2,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4086,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2018",
+      "Fecha": 1520928000000,
+      "FK_Periodo": 2,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4087,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2018",
+      "Fecha": 1522134000000,
+      "FK_Periodo": 3,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4268,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2018",
+      "Fecha": 1523602800000,
+      "FK_Periodo": 3,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4269,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2018",
+      "Fecha": 1526022000000,
+      "FK_Periodo": 4,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4270,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2018",
+      "Fecha": 1528873200000,
+      "FK_Periodo": 5,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4271,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2018",
+      "Fecha": 1531465200000,
+      "FK_Periodo": 6,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4272,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2018",
+      "Fecha": 1534230000000,
+      "FK_Periodo": 7,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4273,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2018",
+      "Fecha": 1536735600000,
+      "FK_Periodo": 8,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4274,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2018",
+      "Fecha": 1539241200000,
+      "FK_Periodo": 9,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4275,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2018",
+      "Fecha": 1542182400000,
+      "FK_Periodo": 10,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4276,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2018",
+      "Fecha": 1544774400000,
+      "FK_Periodo": 11,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4295,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2018",
+      "Fecha": 1524812400000,
+      "FK_Periodo": 4,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4296,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2018",
+      "Fecha": 1527663600000,
+      "FK_Periodo": 5,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4297,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2018",
+      "Fecha": 1530169200000,
+      "FK_Periodo": 6,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4298,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2018",
+      "Fecha": 1532934000000,
+      "FK_Periodo": 7,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4299,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2018",
+      "Fecha": 1535612400000,
+      "FK_Periodo": 8,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4300,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2018",
+      "Fecha": 1538118000000,
+      "FK_Periodo": 9,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4301,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2018",
+      "Fecha": 1540886400000,
+      "FK_Periodo": 10,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4302,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2018",
+      "Fecha": 1543478400000,
+      "FK_Periodo": 11,
+      "Anyo": 2018
+    },
+    {
+      "Id": 4303,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2018",
+      "Fecha": 1545984000000,
+      "FK_Periodo": 12,
+      "Anyo": 2018
+    },
+    {
+      "Id": 6473,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2018",
+      "Fecha": 1547539200000,
+      "FK_Periodo": 12,
+      "Anyo": 2018
+    },
+    {
+      "Id": 6474,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2019",
+      "Fecha": 1550217600000,
+      "FK_Periodo": 1,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6475,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2019",
+      "Fecha": 1552464000000,
+      "FK_Periodo": 2,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6476,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2019",
+      "Fecha": 1555052400000,
+      "FK_Periodo": 3,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6477,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2019",
+      "Fecha": 1557817200000,
+      "FK_Periodo": 4,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6478,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2019",
+      "Fecha": 1560322800000,
+      "FK_Periodo": 5,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6479,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2019",
+      "Fecha": 1562914800000,
+      "FK_Periodo": 6,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6480,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2019",
+      "Fecha": 1565679600000,
+      "FK_Periodo": 7,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6481,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2019",
+      "Fecha": 1568358000000,
+      "FK_Periodo": 8,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6482,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2019",
+      "Fecha": 1570777200000,
+      "FK_Periodo": 9,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6483,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2019",
+      "Fecha": 1573718400000,
+      "FK_Periodo": 10,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6484,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2019",
+      "Fecha": 1576224000000,
+      "FK_Periodo": 11,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6485,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2019",
+      "Fecha": 1548921600000,
+      "FK_Periodo": 1,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6486,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2019",
+      "Fecha": 1551340800000,
+      "FK_Periodo": 2,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6487,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2019",
+      "Fecha": 1553760000000,
+      "FK_Periodo": 3,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6488,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2019",
+      "Fecha": 1556607600000,
+      "FK_Periodo": 4,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6489,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2019",
+      "Fecha": 1559199600000,
+      "FK_Periodo": 5,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6490,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2019",
+      "Fecha": 1561618800000,
+      "FK_Periodo": 6,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6491,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2019",
+      "Fecha": 1564383600000,
+      "FK_Periodo": 7,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6492,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2019",
+      "Fecha": 1567062000000,
+      "FK_Periodo": 8,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6493,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2019",
+      "Fecha": 1569826800000,
+      "FK_Periodo": 9,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6494,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2019",
+      "Fecha": 1572422400000,
+      "FK_Periodo": 10,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6495,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2019",
+      "Fecha": 1574928000000,
+      "FK_Periodo": 11,
+      "Anyo": 2019
+    },
+    {
+      "Id": 6496,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2019",
+      "Fecha": 1577692800000,
+      "FK_Periodo": 12,
+      "Anyo": 2019
+    },
+    {
+      "Id": 7856,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2019",
+      "Fecha": 1579075200000,
+      "FK_Periodo": 12,
+      "Anyo": 2019
+    },
+    {
+      "Id": 7858,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Enero 2020",
+      "Fecha": 1580457600000,
+      "FK_Periodo": 1,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7860,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2020",
+      "Fecha": 1581667200000,
+      "FK_Periodo": 1,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7862,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2020",
+      "Fecha": 1582790400000,
+      "FK_Periodo": 2,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7864,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2020",
+      "Fecha": 1584086400000,
+      "FK_Periodo": 2,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7866,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2020",
+      "Fecha": 1585551600000,
+      "FK_Periodo": 3,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7868,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2020",
+      "Fecha": 1586934000000,
+      "FK_Periodo": 3,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7870,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2020",
+      "Fecha": 1588230000000,
+      "FK_Periodo": 4,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7872,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2020",
+      "Fecha": 1589439600000,
+      "FK_Periodo": 4,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7874,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2020",
+      "Fecha": 1590649200000,
+      "FK_Periodo": 5,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7876,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2020",
+      "Fecha": 1591945200000,
+      "FK_Periodo": 5,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7878,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2020",
+      "Fecha": 1593414000000,
+      "FK_Periodo": 6,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7880,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2020",
+      "Fecha": 1594710000000,
+      "FK_Periodo": 6,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7882,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2020",
+      "Fecha": 1596092400000,
+      "FK_Periodo": 7,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7884,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2020",
+      "Fecha": 1597302000000,
+      "FK_Periodo": 7,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7886,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2020",
+      "Fecha": 1598857200000,
+      "FK_Periodo": 8,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7888,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2020",
+      "Fecha": 1599807600000,
+      "FK_Periodo": 8,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7890,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2020",
+      "Fecha": 1601362800000,
+      "FK_Periodo": 9,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7892,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2020",
+      "Fecha": 1602658800000,
+      "FK_Periodo": 9,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7894,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2020",
+      "Fecha": 1603958400000,
+      "FK_Periodo": 10,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7896,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2020",
+      "Fecha": 1605254400000,
+      "FK_Periodo": 10,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7898,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2020",
+      "Fecha": 1606723200000,
+      "FK_Periodo": 11,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7900,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2020",
+      "Fecha": 1607673600000,
+      "FK_Periodo": 11,
+      "Anyo": 2020
+    },
+    {
+      "Id": 7902,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2020",
+      "Fecha": 1609315200000,
+      "FK_Periodo": 12,
+      "Anyo": 2020
+    },
+    {
+      "Id": 8105,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2020",
+      "Fecha": 1587464100000,
+      "FK_Periodo": 3,
+      "Anyo": 2020
+    },
+    {
+      "Id": 8473,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2020",
+      "Fecha": 1610697600000,
+      "FK_Periodo": 12,
+      "Anyo": 2020
+    },
+    {
+      "Id": 8474,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Enero 2021",
+      "Fecha": 1611907200000,
+      "FK_Periodo": 1,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8475,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2021",
+      "Fecha": 1613116800000,
+      "FK_Periodo": 1,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8476,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2021",
+      "Fecha": 1614326400000,
+      "FK_Periodo": 2,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8477,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2021",
+      "Fecha": 1615536000000,
+      "FK_Periodo": 2,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8478,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2021",
+      "Fecha": 1617087600000,
+      "FK_Periodo": 3,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8479,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2021",
+      "Fecha": 1618383600000,
+      "FK_Periodo": 3,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8480,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2021",
+      "Fecha": 1619679600000,
+      "FK_Periodo": 4,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8481,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2021",
+      "Fecha": 1620975600000,
+      "FK_Periodo": 4,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8482,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2021",
+      "Fecha": 1622444400000,
+      "FK_Periodo": 5,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8483,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2021",
+      "Fecha": 1623394800000,
+      "FK_Periodo": 5,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8484,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2021",
+      "Fecha": 1624950000000,
+      "FK_Periodo": 6,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8485,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2021",
+      "Fecha": 1626246000000,
+      "FK_Periodo": 6,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8486,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2021",
+      "Fecha": 1627542000000,
+      "FK_Periodo": 7,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8487,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2021",
+      "Fecha": 1630306800000,
+      "FK_Periodo": 8,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8488,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2021",
+      "Fecha": 1631602800000,
+      "FK_Periodo": 8,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8489,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2021",
+      "Fecha": 1632898800000,
+      "FK_Periodo": 9,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8490,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2021",
+      "Fecha": 1634194800000,
+      "FK_Periodo": 9,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8491,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2021",
+      "Fecha": 1635404400000,
+      "FK_Periodo": 10,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8492,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2021",
+      "Fecha": 1636704000000,
+      "FK_Periodo": 10,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8493,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2021",
+      "Fecha": 1638172800000,
+      "FK_Periodo": 11,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8494,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2021",
+      "Fecha": 1639555200000,
+      "FK_Periodo": 11,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8587,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2021",
+      "Fecha": 1628838000000,
+      "FK_Periodo": 7,
+      "Anyo": 2021
+    },
+    {
+      "Id": 8918,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2021",
+      "Fecha": 1642147200000,
+      "FK_Periodo": 12,
+      "Anyo": 2021
+    },
+    {
+      "Id": 9100,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2022",
+      "Fecha": 1646035200000,
+      "FK_Periodo": 2,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9101,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2022",
+      "Fecha": 1646985600000,
+      "FK_Periodo": 2,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9102,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2022",
+      "Fecha": 1648623600000,
+      "FK_Periodo": 3,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9103,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2022",
+      "Fecha": 1649833200000,
+      "FK_Periodo": 3,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9104,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2022",
+      "Fecha": 1651129200000,
+      "FK_Periodo": 4,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9105,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2022",
+      "Fecha": 1652425200000,
+      "FK_Periodo": 4,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9106,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance.Mayo 2022",
+      "Fecha": 1653894000000,
+      "FK_Periodo": 5,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9107,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2022",
+      "Fecha": 1654844400000,
+      "FK_Periodo": 5,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9108,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2022",
+      "Fecha": 1656486000000,
+      "FK_Periodo": 6,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9109,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2022",
+      "Fecha": 1657695600000,
+      "FK_Periodo": 6,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9110,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2022",
+      "Fecha": 1659078000000,
+      "FK_Periodo": 7,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9111,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2022",
+      "Fecha": 1660287600000,
+      "FK_Periodo": 7,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9112,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2022",
+      "Fecha": 1661842800000,
+      "FK_Periodo": 8,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9113,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2022",
+      "Fecha": 1663052400000,
+      "FK_Periodo": 8,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9114,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2022",
+      "Fecha": 1664434800000,
+      "FK_Periodo": 9,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9115,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2022",
+      "Fecha": 1665730800000,
+      "FK_Periodo": 9,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9116,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2022",
+      "Fecha": 1666940400000,
+      "FK_Periodo": 10,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9117,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2022",
+      "Fecha": 1668499200000,
+      "FK_Periodo": 10,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9118,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2022",
+      "Fecha": 1669708800000,
+      "FK_Periodo": 11,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9119,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2022",
+      "Fecha": 1671004800000,
+      "FK_Periodo": 11,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9120,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2022",
+      "Fecha": 1672387200000,
+      "FK_Periodo": 12,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9208,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2021",
+      "Fecha": 1640851200000,
+      "FK_Periodo": 12,
+      "Anyo": 2021
+    },
+    {
+      "Id": 9349,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2022",
+      "Fecha": 1643626920000,
+      "FK_Periodo": 1,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9352,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2022",
+      "Fecha": 1644843600000,
+      "FK_Periodo": 1,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9356,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2022",
+      "Fecha": 1644912000000,
+      "FK_Periodo": 1,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9607,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2022",
+      "Fecha": 1673596800000,
+      "FK_Periodo": 12,
+      "Anyo": 2022
+    },
+    {
+      "Id": 9621,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Enero 2023",
+      "Fecha": 1675065600000,
+      "FK_Periodo": 1,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9629,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2023",
+      "Fecha": 1676448000000,
+      "FK_Periodo": 1,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9641,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2023",
+      "Fecha": 1677571200000,
+      "FK_Periodo": 2,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9656,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2023",
+      "Fecha": 1678780800000,
+      "FK_Periodo": 2,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9677,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2023",
+      "Fecha": 1680159600000,
+      "FK_Periodo": 3,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9687,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2023",
+      "Fecha": 1681455600000,
+      "FK_Periodo": 3,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9703,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2023",
+      "Fecha": 1682665200000,
+      "FK_Periodo": 4,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9713,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2023",
+      "Fecha": 1683874800000,
+      "FK_Periodo": 4,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9726,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2023",
+      "Fecha": 1685430000000,
+      "FK_Periodo": 5,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9741,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2023",
+      "Fecha": 1686639600000,
+      "FK_Periodo": 5,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9757,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2023",
+      "Fecha": 1688022000000,
+      "FK_Periodo": 6,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9768,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2023",
+      "Fecha": 1689145200000,
+      "FK_Periodo": 6,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9784,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2023",
+      "Fecha": 1690527600000,
+      "FK_Periodo": 7,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9793,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2023",
+      "Fecha": 1691737200000,
+      "FK_Periodo": 7,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9807,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2023",
+      "Fecha": 1693378800000,
+      "FK_Periodo": 8,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9819,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2023",
+      "Fecha": 1694502000000,
+      "FK_Periodo": 8,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9836,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2023",
+      "Fecha": 1695884400000,
+      "FK_Periodo": 9,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9847,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2023",
+      "Fecha": 1697180400000,
+      "FK_Periodo": 9,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9864,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2023",
+      "Fecha": 1698652800000,
+      "FK_Periodo": 10,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9873,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2023",
+      "Fecha": 1699948800000,
+      "FK_Periodo": 10,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9887,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2023",
+      "Fecha": 1701244800000,
+      "FK_Periodo": 11,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9899,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2023",
+      "Fecha": 1702540800000,
+      "FK_Periodo": 11,
+      "Anyo": 2023
+    },
+    {
+      "Id": 9919,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2023",
+      "Fecha": 1703836800000,
+      "FK_Periodo": 12,
+      "Anyo": 2023
+    },
+    {
+      "Id": 10236,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2023",
+      "Fecha": 1705046400000,
+      "FK_Periodo": 12,
+      "Anyo": 2023
+    },
+    {
+      "Id": 10252,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Enero 2024",
+      "Fecha": 1706601600000,
+      "FK_Periodo": 1,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10283,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2024",
+      "Fecha": 1720767600000,
+      "FK_Periodo": 6,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10318,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2024",
+      "Fecha": 1722322800000,
+      "FK_Periodo": 7,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10335,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2024",
+      "Fecha": 1707984000000,
+      "FK_Periodo": 1,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10336,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2024",
+      "Fecha": 1709193600000,
+      "FK_Periodo": 2,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10339,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2024",
+      "Fecha": 1710403200000,
+      "FK_Periodo": 2,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10341,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2024",
+      "Fecha": 1711526400000,
+      "FK_Periodo": 3,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10343,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2024",
+      "Fecha": 1712905200000,
+      "FK_Periodo": 3,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10345,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2024",
+      "Fecha": 1714374000000,
+      "FK_Periodo": 4,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10346,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2024",
+      "Fecha": 1715670000000,
+      "FK_Periodo": 4,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10347,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2024",
+      "Fecha": 1717052400000,
+      "FK_Periodo": 5,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10348,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2024",
+      "Fecha": 1718262000000,
+      "FK_Periodo": 5,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10349,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2024",
+      "Fecha": 1719558000000,
+      "FK_Periodo": 6,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10395,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2024",
+      "Fecha": 1723532400000,
+      "FK_Periodo": 7,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10397,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2024",
+      "Fecha": 1724914800000,
+      "FK_Periodo": 8,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10399,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2024",
+      "Fecha": 1726124400000,
+      "FK_Periodo": 8,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10400,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2024",
+      "Fecha": 1727420400000,
+      "FK_Periodo": 9,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10401,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2024",
+      "Fecha": 1728975600000,
+      "FK_Periodo": 9,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10402,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2024",
+      "Fecha": 1730275200000,
+      "FK_Periodo": 10,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10403,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2024",
+      "Fecha": 1731571200000,
+      "FK_Periodo": 10,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10404,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2024",
+      "Fecha": 1732780800000,
+      "FK_Periodo": 11,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10405,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2024",
+      "Fecha": 1734076800000,
+      "FK_Periodo": 11,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10406,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2024",
+      "Fecha": 1735545600000,
+      "FK_Periodo": 12,
+      "Anyo": 2024
+    },
+    {
+      "Id": 10878,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2017",
+      "Fecha": 1718970300000,
+      "FK_Periodo": 1,
+      "Anyo": 2017
+    },
+    {
+      "Id": 11260,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2024",
+      "Fecha": 1736928000000,
+      "FK_Periodo": 12,
+      "Anyo": 2024
+    },
+    {
+      "Id": 11278,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Enero 2025",
+      "Fecha": 1738224000000,
+      "FK_Periodo": 1,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11289,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2025",
+      "Fecha": 1739520000000,
+      "FK_Periodo": 1,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11302,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2025",
+      "Fecha": 1740643200000,
+      "FK_Periodo": 2,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11317,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2025",
+      "Fecha": 1741939200000,
+      "FK_Periodo": 2,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11336,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2025",
+      "Fecha": 1743148800000,
+      "FK_Periodo": 3,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11345,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2025",
+      "Fecha": 1744354800000,
+      "FK_Periodo": 3,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11362,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2025",
+      "Fecha": 1745910000000,
+      "FK_Periodo": 4,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11373,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2025",
+      "Fecha": 1747206000000,
+      "FK_Periodo": 4,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11388,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2025",
+      "Fecha": 1748588400000,
+      "FK_Periodo": 5,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11401,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2025",
+      "Fecha": 1749798000000,
+      "FK_Periodo": 5,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11418,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2025",
+      "Fecha": 1751007600000,
+      "FK_Periodo": 6,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11430,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2025",
+      "Fecha": 1752562800000,
+      "FK_Periodo": 6,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11448,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2025",
+      "Fecha": 1753858800000,
+      "FK_Periodo": 7,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11458,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2025",
+      "Fecha": 1755068400000,
+      "FK_Periodo": 7,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11473,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2025",
+      "Fecha": 1756450800000,
+      "FK_Periodo": 8,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11484,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2025",
+      "Fecha": 1757660400000,
+      "FK_Periodo": 8,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11503,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2025",
+      "Fecha": 1759129200000,
+      "FK_Periodo": 9,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11513,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2025",
+      "Fecha": 1760511600000,
+      "FK_Periodo": 9,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11533,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2025",
+      "Fecha": 1761811200000,
+      "FK_Periodo": 10,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11541,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2025",
+      "Fecha": 1763107200000,
+      "FK_Periodo": 10,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11556,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2025",
+      "Fecha": 1764316800000,
+      "FK_Periodo": 11,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11569,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2025",
+      "Fecha": 1765526400000,
+      "FK_Periodo": 11,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11589,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2025",
+      "Fecha": 1767081600000,
+      "FK_Periodo": 12,
+      "Anyo": 2025
+    },
+    {
+      "Id": 11916,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2024",
+      "Fecha": 1734940800000,
+      "FK_Periodo": 11,
+      "Anyo": 2024
+    },
+    {
+      "Id": 12437,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2025",
+      "Fecha": 1768464000000,
+      "FK_Periodo": 12,
+      "Anyo": 2025
+    },
+    {
+      "Id": 12454,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Enero 2026",
+      "Fecha": 1769760000000,
+      "FK_Periodo": 1,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12465,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2026",
+      "Fecha": 1770969600000,
+      "FK_Periodo": 1,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12479,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2026",
+      "Fecha": 1772179200000,
+      "FK_Periodo": 2,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12496,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2026",
+      "Fecha": 1773388800000,
+      "FK_Periodo": 2,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12512,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2026",
+      "Fecha": 1774598400000,
+      "FK_Periodo": 3,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12525,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2026",
+      "Fecha": 1776150000000,
+      "FK_Periodo": 3,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12540,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2026",
+      "Fecha": 1777446000000,
+      "FK_Periodo": 4,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12552,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2026",
+      "Fecha": 1778742000000,
+      "FK_Periodo": 4,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12567,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2026",
+      "Fecha": 1780038000000,
+      "FK_Periodo": 5,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12581,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2026",
+      "Fecha": 1781247600000,
+      "FK_Periodo": 5,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12597,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2026",
+      "Fecha": 1782716400000,
+      "FK_Periodo": 6,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12611,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2026",
+      "Fecha": 1784098800000,
+      "FK_Periodo": 6,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12626,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2026",
+      "Fecha": 1785394800000,
+      "FK_Periodo": 7,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12636,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2026",
+      "Fecha": 1786604400000,
+      "FK_Periodo": 7,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12652,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2026",
+      "Fecha": 1787900400000,
+      "FK_Periodo": 8,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12666,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2026",
+      "Fecha": 1789455600000,
+      "FK_Periodo": 8,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12683,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2026",
+      "Fecha": 1790665200000,
+      "FK_Periodo": 9,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12694,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2026",
+      "Fecha": 1791961200000,
+      "FK_Periodo": 9,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12711,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2026",
+      "Fecha": 1793347200000,
+      "FK_Periodo": 10,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12720,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2026",
+      "Fecha": 1794556800000,
+      "FK_Periodo": 10,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12736,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2026",
+      "Fecha": 1795766400000,
+      "FK_Periodo": 11,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12751,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2026",
+      "Fecha": 1797321600000,
+      "FK_Periodo": 11,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12769,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2026",
+      "Fecha": 1798617600000,
+      "FK_Periodo": 12,
+      "Anyo": 2026
+    },
+    {
+      "Id": 12999,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2020",
+      "Fecha": 1771414200000,
+      "FK_Periodo": 6,
+      "Anyo": 2020
+    },
+    {
+      "Id": 13095,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Diciembre 2026",
+      "Fecha": 1799913600000,
+      "FK_Periodo": 12,
+      "Anyo": 2026
+    },
+    {
+      "Id": 13127,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Enero 2027",
+      "Fecha": 1801209600000,
+      "FK_Periodo": 1,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13150,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Enero 2027",
+      "Fecha": 1802419200000,
+      "FK_Periodo": 1,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13189,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Febrero 2027",
+      "Fecha": 1803628800000,
+      "FK_Periodo": 2,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13219,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Febrero 2027",
+      "Fecha": 1804838400000,
+      "FK_Periodo": 2,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13258,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Marzo 2027",
+      "Fecha": 1806390000000,
+      "FK_Periodo": 3,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13288,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Marzo 2027",
+      "Fecha": 1807599600000,
+      "FK_Periodo": 3,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13325,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Abril 2027",
+      "Fecha": 1808982000000,
+      "FK_Periodo": 4,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13355,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Abril 2027",
+      "Fecha": 1810278000000,
+      "FK_Periodo": 4,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13381,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Mayo 2027",
+      "Fecha": 1811487600000,
+      "FK_Periodo": 5,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13402,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Mayo 2027",
+      "Fecha": 1812697200000,
+      "FK_Periodo": 5,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13433,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Junio 2027",
+      "Fecha": 1814252400000,
+      "FK_Periodo": 6,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13450,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Junio 2027",
+      "Fecha": 1815548400000,
+      "FK_Periodo": 6,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13468,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Julio 2027",
+      "Fecha": 1816930800000,
+      "FK_Periodo": 7,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13491,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Julio 2027",
+      "Fecha": 1818140400000,
+      "FK_Periodo": 7,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13507,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Agosto 2027",
+      "Fecha": 1819609200000,
+      "FK_Periodo": 8,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13528,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Agosto 2027",
+      "Fecha": 1820905200000,
+      "FK_Periodo": 8,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13551,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Septiembre 2027",
+      "Fecha": 1822201200000,
+      "FK_Periodo": 9,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13573,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Septiembre 2027",
+      "Fecha": 1823497200000,
+      "FK_Periodo": 9,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13592,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Octubre 2027",
+      "Fecha": 1824793200000,
+      "FK_Periodo": 10,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13610,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Octubre 2027",
+      "Fecha": 1826006400000,
+      "FK_Periodo": 10,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13628,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Noviembre 2027",
+      "Fecha": 1827475200000,
+      "FK_Periodo": 11,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13663,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Noviembre 2027",
+      "Fecha": 1828771200000,
+      "FK_Periodo": 11,
+      "Anyo": 2027
+    },
+    {
+      "Id": 13687,
+      "FK_Publicacion": 8,
+      "Nombre": "Índice de Precios de Consumo. Avance. Diciembre 2027",
+      "Fecha": 1830153600000,
+      "FK_Periodo": 12,
+      "Anyo": 2027
+    }
+  ]
+}

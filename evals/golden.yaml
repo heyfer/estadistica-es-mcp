@@ -1,0 +1,176 @@
+# Golden set (D-19). Borrador de agentes CONFIRMADO por el humano el 2026-12-08 (los 22 casos).
+#
+# El HUMANO confirma cada caso contra la página del `oraculo` o la nota de prensa del INE, nunca contra
+# estos borradores ni contra el propio servidor, y solo entonces cambia a `confirmado: true`.
+# Los agentes NUNCA escriben `confirmado: true` (code-reviewer y data-verifier lo marcan 🔴).
+# Las páginas consul comparten base de datos con Tempus: para cifras titulares, preferir la nota de prensa.
+#
+# Caducidad: las series IPC290751 (periodos 2026-09/2026-10) salen de la ventana nult=12 hacia oct-2027;
+# renovar esos casos antes. `derivado` es una excepción a first-principles 8 (el INE no publica esas
+# variaciones; el humano las recalcula desde los índices del oráculo según la fórmula de `nota`) y no
+# cuenta en el 12/4/4.
+# Las páginas consul pintan los valores con JS; para ver la tabla en HTML, el humano puede usar
+# `https://www.ine.es/consul/serie.do?d=true&s=<COD>&nult=12`.
+
+- id: G-01
+  tipo: valor
+  pregunta: "Índice general del IPC nacional, base 2021, 2025-12"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC251852", "ultimos": 12}}
+  esperado: {"serie": "IPC251852", "periodo": "2025-12", "valor": 119.942}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+- id: G-02
+  tipo: valor
+  pregunta: "Índice general del IPC nacional, base 2021, 2025-11"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC251852", "ultimos": 12}}
+  esperado: {"serie": "IPC251852", "periodo": "2025-11", "valor": 119.532}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+- id: G-03
+  tipo: valor
+  pregunta: "Índice general del IPC nacional, base 2021, 2025-10"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC251852", "ultimos": 12}}
+  esperado: {"serie": "IPC251852", "periodo": "2025-10", "valor": 119.301}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+- id: G-04
+  tipo: valor
+  pregunta: "Índice general del IPC nacional, base 2021, 2025-09"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC251852", "ultimos": 12}}
+  esperado: {"serie": "IPC251852", "periodo": "2025-09", "valor": 118.485}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+- id: G-05
+  tipo: valor
+  pregunta: "Índice general nacional (tabla 50902), 2025-12"
+  llamada: {"tool": "ine_tabla", "args": {"tabla": "50902", "filtros": {"Grupos ECOICOP": "Índice general", "Tipo de dato": "Índice"}, "ultimos": 12}}
+  esperado: {"serie": "IPC251852", "periodo": "2025-12", "valor": 119.942}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+- id: G-06
+  tipo: valor
+  pregunta: "Índice general nacional (tabla 50902), 2025-11"
+  llamada: {"tool": "ine_tabla", "args": {"tabla": "50902", "filtros": {"Grupos ECOICOP": "Índice general", "Tipo de dato": "Índice"}, "ultimos": 12}}
+  esperado: {"serie": "IPC251852", "periodo": "2025-11", "valor": 119.532}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+- id: G-07
+  tipo: valor
+  pregunta: "Índice general del IPC nacional, base 2025, 2026-10"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC290751", "ultimos": 12}}
+  esperado: {"serie": "IPC290751", "periodo": "2026-10", "valor": 105.651}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC290751&nult=12&L=0
+  confirmado: true
+- id: G-08
+  tipo: valor
+  pregunta: "Índice general del IPC nacional, base 2025, 2026-09"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC290751", "ultimos": 12}}
+  esperado: {"serie": "IPC290751", "periodo": "2026-09", "valor": 104.978}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC290751&nult=12&L=0
+  confirmado: true
+- id: G-09
+  tipo: valor
+  pregunta: "Índice general del IPC nacional, base 2025, 2025-12"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC290751", "ultimos": 12}}
+  esperado: {"serie": "IPC290751", "periodo": "2025-12", "valor": 101.289}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC290751&nult=12&L=0
+  confirmado: true
+- id: G-10
+  tipo: valor
+  pregunta: "Variación mensual del IPC general nacional, 2025-12"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC251855", "ultimos": 12}}
+  esperado: {"serie": "IPC251855", "periodo": "2025-12", "valor": 0.3}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251855&nult=12&L=0
+  confirmado: true
+  nota: "Nota de prensa (referencia más fuerte): https://www.ine.es/dyngs/Prensa/IPC1225.htm (dic 2025: mensual 0,3 %, anual 2,9 %)."
+- id: G-11
+  tipo: valor
+  pregunta: "Variación mensual del IPC general nacional, 2025-11"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC251855", "ultimos": 12}}
+  esperado: {"serie": "IPC251855", "periodo": "2025-11", "valor": 0.2}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251855&nult=12&L=0
+  confirmado: true
+  nota: "Nota de prensa (referencia más fuerte): https://www.ine.es/dyngs/Prensa/IPC1225.htm (dic 2025: mensual 0,3 %, anual 2,9 %)."
+- id: G-12
+  tipo: valor
+  pregunta: "Índice general del IPC nacional, base 2025, 2026-10 (tabla 24077)"
+  llamada: {"tool": "ine_tabla", "args": {"tabla": "24077", "filtros": {}, "ultimos": 12}}
+  esperado: {"serie": "IPC290751", "periodo": "2026-10", "valor": 105.651}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC290751&nult=12&L=0
+  confirmado: true
+- id: G-13
+  tipo: derivado
+  pregunta: "Variación del índice general IPC base 2021 de nov a dic 2025"
+  llamada: {"tool": "variacion", "args": {"serie": "IPC251852", "desde": "2025-11", "hasta": "2025-12", "ultimos": 12}}
+  esperado: {"absoluta": 0.41, "porcentual": 0.343}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+  nota: "absoluta = 119.942 - 119.532; porcentual = absoluta / 119.532 * 100 redondeado a 3 decimales (el INE publica 0.3 con 1 decimal). El humano recalcula desde los índices del oráculo. Nota de prensa (referencia más fuerte): https://www.ine.es/dyngs/Prensa/IPC1225.htm (dic 2025: mensual 0,3 %, anual 2,9 %)."
+- id: G-14
+  tipo: derivado
+  pregunta: "Variación del índice general IPC base 2025 de sep a oct 2026"
+  llamada: {"tool": "variacion", "args": {"serie": "IPC290751", "desde": "2026-09", "hasta": "2026-10", "ultimos": 12}}
+  esperado: {"absoluta": 0.673, "porcentual": 0.641}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC290751&nult=12&L=0
+  confirmado: true
+  nota: "absoluta = 105.651 - 104.978; porcentual = absoluta / 104.978 * 100 a 3 decimales. Valores producidos por la herramienta variacion el 2026-12-07; el humano los recalcula desde los índices del oráculo. Nota de prensa (referencia más fuerte): https://www.ine.es/dyngs/Prensa/IPC1026.htm (oct 2026: mensual 0,6 %, anual 4,9 %)."
+- id: G-15
+  tipo: obsolescencia
+  pregunta: "¿Está vigente la serie IPC base 2021 (IPC251852)?"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC251852", "ultimos": 12}}
+  esperado: {"status": "discontinuada"}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+- id: G-16
+  tipo: obsolescencia
+  pregunta: "¿Está vigente el índice general de la tabla 50902 (base 2021)?"
+  llamada: {"tool": "ine_tabla", "args": {"tabla": "50902", "filtros": {"Grupos ECOICOP": "Índice general", "Tipo de dato": "Índice"}, "ultimos": 12}}
+  esperado: {"status": "discontinuada"}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+- id: G-17
+  tipo: obsolescencia
+  pregunta: "¿Está vigente la serie IPC base 2025 (IPC290751)?"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC290751", "ultimos": 12}}
+  esperado: {"status": "vigente"}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC290751&nult=12&L=0
+  confirmado: true
+- id: G-18
+  tipo: obsolescencia
+  pregunta: "Buscar el índice general nacional del IPC: aparece la serie vigente y no la de base antigua"
+  llamada: {"tool": "ine_buscar_series", "args": {"operacion": "IPC", "texto": "nacional indice general"}}
+  esperado: {"contiene": ["IPC290751"], "no_contiene": ["IPC251852"]}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC290751&nult=12&L=0
+  confirmado: true
+- id: G-19
+  tipo: rechazo
+  pregunta: "Serie inexistente XXX000000"
+  llamada: {"tool": "ine_serie", "args": {"cod": "XXX000000"}}
+  esperado: {"error": "NOT_FOUND"}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+  nota: "Oráculo: la serie no existe; el humano comprueba que el INE no la publica (usar la página de la serie de referencia)."
+- id: G-20
+  tipo: rechazo
+  pregunta: "Operación inexistente NOEXISTE"
+  llamada: {"tool": "ine_buscar_series", "args": {"operacion": "NOEXISTE", "texto": "indice"}}
+  esperado: {"error": "NOT_FOUND"}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+  nota: "rechazo: el oraculo es página de referencia; lo que se comprueba es el error tipado (operación inexistente en el catálogo de este servidor)."
+- id: G-21
+  tipo: rechazo
+  pregunta: "Filtro de tabla inexistente"
+  llamada: {"tool": "ine_tabla", "args": {"tabla": "50902", "filtros": {"Grupos ECOICOP": "Inexistente"}}}
+  esperado: {"error": "INVALID_ARGUMENT"}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC251852&nult=12&L=0
+  confirmado: true
+  nota: "rechazo: el oraculo es página de referencia; lo que se comprueba es el error tipado (el valor de filtro no existe en la tabla 50902)."
+- id: G-22
+  tipo: rechazo
+  pregunta: "Pedir 121 observaciones (máximo 120)"
+  llamada: {"tool": "ine_serie", "args": {"cod": "IPC290751", "ultimos": 121}}
+  esperado: {"error": "INVALID_ARGUMENT"}
+  oraculo: https://www.ine.es/consul/serie.do?s=IPC290751&nult=12&L=0
+  confirmado: true
+  nota: "rechazo: el oraculo es página de referencia; lo que se comprueba es el error tipado. El límite de 120 observaciones es de este servidor, no un hecho del INE."

@@ -1,0 +1,12 @@
+{
+  "url": "https://servicios.ine.es/wstempus/js/ES/VARIABLE/3",
+  "retrieved_at": "2026-12-04T13:23:02.015670+00:00",
+  "status": 200,
+  "etag": "\"1796390582:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ\"",
+  "last_modified": "Fri, 04 Dec 2026 13:23:00 GMT",
+  "body": {
+    "Id": 3,
+    "Nombre": "Tipo de dato",
+    "Codigo": ""
+  }
+}

@@ -1,0 +1,796 @@
+{
+  "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/50902?nult=1&tip=A",
+  "retrieved_at": "2026-12-04T11:09:12.843168+00:00",
+  "status": 200,
+  "etag": "\"1796382552:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ\"",
+  "last_modified": "Fri, 04 Dec 2026 11:09:10 GMT",
+  "body": [
+    {
+      "COD": "IPC251852",
+      "Nombre": "Nacional. Índice general. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Notas": [
+        {
+          "texto": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=ultiDatos&idp=1254735976607#~#https://www.ine.es/consul/serie.do?s=IPC206446&nult=100&TB_iframe=true&position=center&width=700&height=500&L=0&nocab=1 ",
+          "Fk_TipoNota": 6,
+          "textoTipo": null
+        }
+      ],
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 119.942
+        }
+      ]
+    },
+    {
+      "COD": "IPC251855",
+      "Nombre": "Nacional. Índice general. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.3
+        }
+      ]
+    },
+    {
+      "COD": "IPC251856",
+      "Nombre": "Nacional. Índice general. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 2.9
+        }
+      ]
+    },
+    {
+      "COD": "IPC251858",
+      "Nombre": "Nacional. Índice general. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 2.9
+        }
+      ]
+    },
+    {
+      "COD": "IPC251859",
+      "Nombre": "Nacional. Alimentos y bebidas no alcohólicas. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 133.887
+        }
+      ]
+    },
+    {
+      "COD": "IPC251861",
+      "Nombre": "Nacional. Alimentos y bebidas no alcohólicas. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.2
+        }
+      ]
+    },
+    {
+      "COD": "IPC251862",
+      "Nombre": "Nacional. Alimentos y bebidas no alcohólicas. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 3.0
+        }
+      ]
+    },
+    {
+      "COD": "IPC251863",
+      "Nombre": "Nacional. Alimentos y bebidas no alcohólicas. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 3.0
+        }
+      ]
+    },
+    {
+      "COD": "IPC251864",
+      "Nombre": "Nacional. Bebidas alcohólicas y tabaco. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 122.409
+        }
+      ]
+    },
+    {
+      "COD": "IPC251866",
+      "Nombre": "Nacional. Bebidas alcohólicas y tabaco. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.7
+        }
+      ]
+    },
+    {
+      "COD": "IPC251867",
+      "Nombre": "Nacional. Bebidas alcohólicas y tabaco. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 4.4
+        }
+      ]
+    },
+    {
+      "COD": "IPC251868",
+      "Nombre": "Nacional. Bebidas alcohólicas y tabaco. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 4.4
+        }
+      ]
+    },
+    {
+      "COD": "IPC251869",
+      "Nombre": "Nacional. Vestido y calzado. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 113.894
+        }
+      ]
+    },
+    {
+      "COD": "IPC251871",
+      "Nombre": "Nacional. Vestido y calzado. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": -0.9
+        }
+      ]
+    },
+    {
+      "COD": "IPC251872",
+      "Nombre": "Nacional. Vestido y calzado. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.2
+        }
+      ]
+    },
+    {
+      "COD": "IPC251873",
+      "Nombre": "Nacional. Vestido y calzado. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.2
+        }
+      ]
+    },
+    {
+      "COD": "IPC251874",
+      "Nombre": "Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 115.098
+        }
+      ]
+    },
+    {
+      "COD": "IPC251876",
+      "Nombre": "Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.6
+        }
+      ]
+    },
+    {
+      "COD": "IPC251877",
+      "Nombre": "Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 5.7
+        }
+      ]
+    },
+    {
+      "COD": "IPC251878",
+      "Nombre": "Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 5.7
+        }
+      ]
+    },
+    {
+      "COD": "IPC251879",
+      "Nombre": "Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 113.874
+        }
+      ]
+    },
+    {
+      "COD": "IPC251881",
+      "Nombre": "Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": -0.1
+        }
+      ]
+    },
+    {
+      "COD": "IPC251882",
+      "Nombre": "Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.7
+        }
+      ]
+    },
+    {
+      "COD": "IPC251883",
+      "Nombre": "Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.7
+        }
+      ]
+    },
+    {
+      "COD": "IPC251884",
+      "Nombre": "Nacional. Sanidad. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 108.075
+        }
+      ]
+    },
+    {
+      "COD": "IPC251886",
+      "Nombre": "Nacional. Sanidad. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.2
+        }
+      ]
+    },
+    {
+      "COD": "IPC251887",
+      "Nombre": "Nacional. Sanidad. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 2.3
+        }
+      ]
+    },
+    {
+      "COD": "IPC251888",
+      "Nombre": "Nacional. Sanidad. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 2.3
+        }
+      ]
+    },
+    {
+      "COD": "IPC251889",
+      "Nombre": "Nacional. Transporte. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 113.883
+        }
+      ]
+    },
+    {
+      "COD": "IPC251891",
+      "Nombre": "Nacional. Transporte. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": -0.1
+        }
+      ]
+    },
+    {
+      "COD": "IPC251892",
+      "Nombre": "Nacional. Transporte. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 1.8
+        }
+      ]
+    },
+    {
+      "COD": "IPC251893",
+      "Nombre": "Nacional. Transporte. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 1.8
+        }
+      ]
+    },
+    {
+      "COD": "IPC251894",
+      "Nombre": "Nacional. Comunicaciones. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 102.335
+        }
+      ]
+    },
+    {
+      "COD": "IPC251896",
+      "Nombre": "Nacional. Comunicaciones. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": -0.2
+        }
+      ]
+    },
+    {
+      "COD": "IPC251897",
+      "Nombre": "Nacional. Comunicaciones. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 1.5
+        }
+      ]
+    },
+    {
+      "COD": "IPC251898",
+      "Nombre": "Nacional. Comunicaciones. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 1.5
+        }
+      ]
+    },
+    {
+      "COD": "IPC251899",
+      "Nombre": "Nacional. Ocio y cultura. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 112.384
+        }
+      ]
+    },
+    {
+      "COD": "IPC251901",
+      "Nombre": "Nacional. Ocio y cultura. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 2.8
+        }
+      ]
+    },
+    {
+      "COD": "IPC251902",
+      "Nombre": "Nacional. Ocio y cultura. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.5
+        }
+      ]
+    },
+    {
+      "COD": "IPC251903",
+      "Nombre": "Nacional. Ocio y cultura. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.5
+        }
+      ]
+    },
+    {
+      "COD": "IPC251904",
+      "Nombre": "Nacional. Enseñanza. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 110.694
+        }
+      ]
+    },
+    {
+      "COD": "IPC251906",
+      "Nombre": "Nacional. Enseñanza. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.0
+        }
+      ]
+    },
+    {
+      "COD": "IPC251840",
+      "Nombre": "Nacional. Enseñanza. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 2.6
+        }
+      ]
+    },
+    {
+      "COD": "IPC251841",
+      "Nombre": "Nacional. Enseñanza. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 2.6
+        }
+      ]
+    },
+    {
+      "COD": "IPC251842",
+      "Nombre": "Nacional. Restaurantes y hoteles. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 125.643
+        }
+      ]
+    },
+    {
+      "COD": "IPC251844",
+      "Nombre": "Nacional. Restaurantes y hoteles. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.2
+        }
+      ]
+    },
+    {
+      "COD": "IPC251845",
+      "Nombre": "Nacional. Restaurantes y hoteles. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 4.6
+        }
+      ]
+    },
+    {
+      "COD": "IPC251846",
+      "Nombre": "Nacional. Restaurantes y hoteles. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 4.6
+        }
+      ]
+    },
+    {
+      "COD": "IPC251847",
+      "Nombre": "Nacional. Otros bienes y servicios. Índice. ",
+      "T3_Unidad": "Índice",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 117.044
+        }
+      ]
+    },
+    {
+      "COD": "IPC251849",
+      "Nombre": "Nacional. Otros bienes y servicios. Variación mensual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 0.1
+        }
+      ]
+    },
+    {
+      "COD": "IPC251850",
+      "Nombre": "Nacional. Otros bienes y servicios. Variación anual. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 3.4
+        }
+      ]
+    },
+    {
+      "COD": "IPC251851",
+      "Nombre": "Nacional. Otros bienes y servicios. Variación en lo que va de año. ",
+      "T3_Unidad": "Tasas",
+      "T3_Escala": " ",
+      "Data": [
+        {
+          "Fecha": "2025-12-01T00:00:00.000+01:00",
+          "T3_TipoDato": "Definitivo",
+          "T3_Periodo": "M12",
+          "Anyo": 2025,
+          "Valor": 3.4
+        }
+      ]
+    }
+  ]
+}

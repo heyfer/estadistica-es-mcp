@@ -1,0 +1,31 @@
+{
+  "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC290751?nult=2",
+  "retrieved_at": "2026-12-04T13:17:10.819631+00:00",
+  "status": 200,
+  "etag": "\"1796390230:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ\"",
+  "last_modified": "Fri, 04 Dec 2026 13:17:08 GMT",
+  "body": {
+    "COD": "IPC290751",
+    "Nombre": "Nacional. Índice general. Índice. ",
+    "FK_Unidad": 133,
+    "FK_Escala": 1,
+    "Data": [
+      {
+        "Fecha": 1788213600000,
+        "FK_TipoDato": 1,
+        "FK_Periodo": 9,
+        "Anyo": 2026,
+        "Valor": 104.978,
+        "Secreto": false
+      },
+      {
+        "Fecha": 1790805600000,
+        "FK_TipoDato": 1,
+        "FK_Periodo": 10,
+        "Anyo": 2026,
+        "Valor": 105.651,
+        "Secreto": false
+      }
+    ]
+  }
+}

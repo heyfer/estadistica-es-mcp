@@ -1,0 +1,45 @@
+{
+  "url": "https://servicios.ine.es/wstempus/jsCache/ES/SERIES_TABLA/76134",
+  "retrieved_at": "2026-12-04T13:28:57.762376+00:00",
+  "status": 200,
+  "etag": "\"1796390937:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ\"",
+  "last_modified": "Fri, 04 Dec 2026 13:28:54 GMT",
+  "body": [
+    {
+      "Id": 290752,
+      "COD": "IPC290752",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Índice general. Variación mensual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 120,
+      "FK_Escala": 1,
+      "FK_Unidad": 135
+    },
+    {
+      "Id": 290750,
+      "COD": "IPC290750",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Índice general. Variación anual. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 120,
+      "FK_Escala": 1,
+      "FK_Unidad": 135
+    },
+    {
+      "Id": 290753,
+      "COD": "IPC290753",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Índice general. Variación en lo que va de año. ",
+      "Decimales": 1,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 120,
+      "FK_Escala": 1,
+      "FK_Unidad": 135
+    }
+  ]
+}

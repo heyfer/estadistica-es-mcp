@@ -1,0 +1,38 @@
+{
+  "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC251852?nult=2",
+  "retrieved_at": "2026-12-04T11:09:12.103263+00:00",
+  "status": 200,
+  "etag": "\"1796382552:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ\"",
+  "last_modified": "Fri, 04 Dec 2026 11:09:10 GMT",
+  "body": {
+    "COD": "IPC251852",
+    "Nombre": "Nacional. Índice general. Índice. ",
+    "FK_Unidad": 133,
+    "FK_Escala": 1,
+    "Notas": [
+      {
+        "texto": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=ultiDatos&idp=1254735976607#~#https://www.ine.es/consul/serie.do?s=IPC206446&nult=100&TB_iframe=true&position=center&width=700&height=500&L=0&nocab=1 ",
+        "Fk_TipoNota": 6,
+        "textoTipo": null
+      }
+    ],
+    "Data": [
+      {
+        "Fecha": 1761951600000,
+        "FK_TipoDato": 1,
+        "FK_Periodo": 11,
+        "Anyo": 2025,
+        "Valor": 119.532,
+        "Secreto": false
+      },
+      {
+        "Fecha": 1764543600000,
+        "FK_TipoDato": 1,
+        "FK_Periodo": 12,
+        "Anyo": 2025,
+        "Valor": 119.942,
+        "Secreto": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://servicios.ine.es/wstempus/js/ES/VARIABLE/349",
+  "retrieved_at": "2026-12-04T13:23:01.403754+00:00",
+  "status": 200,
+  "etag": "\"1796390581:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ\"",
+  "last_modified": "Fri, 04 Dec 2026 13:22:59 GMT",
+  "body": {
+    "Id": 349,
+    "Nombre": "Totales Territoriales",
+    "Codigo": "NAC"
+  }
+}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+**/.obsidian/workspace*.json
+.DS_Store
+evals/runs/*.json
+!evals/runs/.gitkeep

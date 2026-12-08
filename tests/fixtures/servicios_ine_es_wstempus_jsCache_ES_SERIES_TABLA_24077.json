@@ -1,0 +1,21 @@
+{
+  "url": "https://servicios.ine.es/wstempus/jsCache/ES/SERIES_TABLA/24077",
+  "retrieved_at": "2026-12-04T13:28:54.980350+00:00",
+  "status": 200,
+  "etag": "\"1796390934:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ:dtagent103492610201219382NbJ\"",
+  "last_modified": "Fri, 04 Dec 2026 13:28:51 GMT",
+  "body": [
+    {
+      "Id": 290751,
+      "COD": "IPC290751",
+      "FK_Operacion": 25,
+      "Nombre": "Nacional. Índice general. Índice. ",
+      "Decimales": 3,
+      "FK_Periodicidad": 1,
+      "FK_Publicacion": 8,
+      "FK_Clasificacion": 120,
+      "FK_Escala": 1,
+      "FK_Unidad": 133
+    }
+  ]
+}
