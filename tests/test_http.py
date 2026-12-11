@@ -26,3 +26,12 @@ async def test_allowed_host_passes():
     url = "https://servicios.ine.es/x"
     async with make_client(transport=httpx.MockTransport(lambda r: httpx.Response(200))) as c:
         assert (await c.get(url)).status_code == 200
+
+
+async def test_notary_hosts_allow_idescat_only_when_asked():
+    from estadistica_es_mcp.http import NOTARY_HOSTS
+    ok = httpx.MockTransport(lambda r: httpx.Response(200))
+    async with make_client(NOTARY_HOSTS, transport=ok) as c:
+        assert (await c.get("https://api.idescat.cat/x")).status_code == 200
+        with pytest.raises(HostNotAllowed):
+            await c.get("https://evil.com/x")
