@@ -1,4 +1,8 @@
-"""CLI `verify <recibo.json>` (RF-10, D-16). No arranca el servidor MCP."""
+"""CLI `verify <recibo.json>` (RF-10, D-16). No arranca el servidor MCP.
+
+Acepta recibos propios (`ine_serie`/`ine_tabla`) y, como notario, respuestas de los MCP
+oficiales del INE y de Idescat (ver notary.py).
+"""
 import asyncio
 import json
 import os
@@ -8,7 +12,7 @@ import sys
 from mcp.server.mcpserver.exceptions import ToolError
 from pydantic import BaseModel, ValidationError
 
-from . import http, idescat, ine
+from . import http, idescat, ine, notary
 from .receipt import IDESCAT_FIELDS, ErrorBody, IdescatObservation, Observation, canonical_sha256
 
 URL_RE = re.compile(r"https://servicios\.ine\.es/wstempus/js/ES/DATOS_SERIE/([A-Z0-9]{1,30})\?nult=([0-9]{1,3})",
@@ -54,6 +58,17 @@ def _rows(obs) -> list[dict]:
     return [{k: getattr(o, k) for k in ("series", "period", *FIELDS)} for o in obs]
 
 
+def _notarize(doc) -> int:
+    """Respuesta de un MCP oficial (INE o Idescat): informe con un resultado por tabla."""
+    try:
+        code, report = notary.verify(doc)
+    except (ValueError, TypeError, KeyError, RecursionError) as e:  # notary.Invalid ⊂ ValueError
+        print(str(e) if isinstance(e, notary.Invalid) else "documento con formato inválido", file=sys.stderr)
+        return _out("INVALID")
+    print(json.dumps(report, ensure_ascii=False))
+    return code
+
+
 def main(argv: list[str]) -> int:
     if len(argv) != 1:
         return _invalid("uso: estadistica-es-mcp verify <recibo.json>")
@@ -61,14 +76,13 @@ def main(argv: list[str]) -> int:
         if os.stat(argv[0]).st_size > MAX_BYTES:
             return _invalid("recibo demasiado grande")
         with open(argv[0], encoding="utf-8") as f:
-            data = json.load(f, parse_constant=_reject)
-        first = data["observations"][0]["receipt"]["source"] if isinstance(data, dict) else None
-    except (OSError, ValueError, KeyError, IndexError, TypeError, RecursionError):
-        return _invalid("recibo ilegible o con formato inválido")
-    if first == "Idescat":
-        return _main_idescat(data)
-    try:
-        obs = ReceiptFile.model_validate(data).observations
+            doc = notary.unwrap(json.load(f, parse_constant=_reject))
+        if not (isinstance(doc, dict) and "observations" in doc):
+            return _notarize(doc)
+        first = doc["observations"][0] if isinstance(doc["observations"], list) and doc["observations"] else None
+        if isinstance(first, dict) and isinstance(first.get("receipt"), dict) and first["receipt"].get("source") == "Idescat":
+            return _main_idescat(doc)  # recibo propio de idescat_tabla
+        obs = ReceiptFile.model_validate(doc).observations
         if not obs or any(o.receipt != obs[0].receipt for o in obs) or len({o.period for o in obs}) != len(obs):
             return _invalid("recibo inconsistente")
         receipt = obs[0].receipt

@@ -163,6 +163,21 @@ Códigos de salida de `verify`:
 
 Aviso (D-16): `GONE` también puede ocurrir con un recibo legítimo si la consulta original usaba `ultimos` y el periodo ya salió de esa ventana, o si el INE retira la serie; `REVISED` es normal con datos provisionales. Un `MATCH` hoy no garantiza `MATCH` mañana. Una demostración completa está en [docs/demo.md](docs/demo.md).
 
+## Notario de cifras: verificar respuestas de los MCP oficiales
+
+`verify` también comprueba respuestas de los servidores MCP oficiales, sin arrancar ninguno de ellos. Guarda en un fichero la salida JSON de la herramienta (o el `CallToolResult` completo, con `structuredContent` o un único texto JSON) y ejecuta `uv run estadistica-es-mcp verify respuesta.json`.
+
+| Fuente | Herramienta | De dónde sale la URL | Qué compara |
+|---|---|---|---|
+| [MCP del INE](https://github.com/es-ine/mcp) | `ine_select_multiple_table_data` | `receipt.api_url` si la respuesta trae recibo; si no, se reconstruye desde `table_id`, `applied_filters` y `applied_period` con `det=2&tip=A` (`url_reconstructed: true`) | `Valor`, `Secreto` y tipo de dato de cada serie y fecha. Si hay recibo, antes comprueba que `results` coincide con su `sha256` (RFC 8785); si no, `INVALID` |
+| [MCP de Idescat](https://github.com/idescat/mcp) | `get_table_data` | `href` del dataset JSON-stat (API de tablas v2) | `value` y `status` de cada celda; informa de `updated` antes y ahora |
+
+La salida es `{"result", "source", "items": [...]}`, con un elemento por tabla y los mismos códigos de salida de arriba; el resultado global es el peor de los elementos (`INVALID` > `ERROR` > `GONE` > `REVISED` > `MATCH`). Las peticiones bloqueadas (con `error`) se ignoran.
+
+Seguridad: el fichero es no confiable. Solo se piden URLs `https` de `servicios.ine.es` (`DATOS_TABLA`) y `api.idescat.cat` (`/taules/v2/.../data`) que encajan con un patrón estricto; el servidor MCP también usa `api.idescat.cat` para `idescat_tabla`.
+
+Límites: sin recibo, una respuesta del INE no se puede comprobar contra manipulación (solo contra la fuente), y la URL reconstruida asume los valores por defecto del servidor oficial. Idescat no devuelve fecha de consulta, así que `receipt_retrieved_at` es `null`. Los tests de Idescat usan una respuesta real grabada (pmh/446/477) y, para casos de forma poco comunes, un dataset sintético. Con `_LAST_`, cuando Idescat publica un año nuevo el más antiguo sale de la ventana y `verify` da `GONE`, igual que con `ultimos` en el INE.
+
 ## Resultados del golden set
 
 El runner determinista (`uv run python -m evals.run`, sin LLM) ejecuta 22 casos contra el servidor en proceso y compara con valores de publicaciones oficiales del INE. Última ejecución confirmada (2026-12-08, exit 0): **22/22 pasados**: 12 casos de valor y 2 derivados con el valor exacto y su recibo, 4 de obsolescencia y 4 de rechazo (error tipado). Los casos, cada uno con la URL de su publicación oficial, están en [evals/golden.yaml](evals/golden.yaml).
