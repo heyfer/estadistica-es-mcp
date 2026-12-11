@@ -4,23 +4,26 @@ from datetime import datetime, timezone
 
 import httpx
 
-ALLOWED_HOSTS = frozenset({"servicios.ine.es"})  # D-08
+ALLOWED_HOSTS = frozenset({"servicios.ine.es"})  # D-08: el servidor MCP solo habla con el INE
+NOTARY_HOSTS = frozenset({"servicios.ine.es", "api.idescat.cat"})  # solo el CLI verify (notario)
 
 
 class HostNotAllowed(ValueError):
     pass
 
 
-async def _check_host(request: httpx.Request) -> None:
-    if request.url.scheme != "https" or request.url.host not in ALLOWED_HOSTS:
-        raise HostNotAllowed(f"{request.url.scheme}://{request.url.host} not allowed")
+def _host_check(hosts: frozenset[str]):
+    async def check(request: httpx.Request) -> None:
+        if request.url.scheme != "https" or request.url.host not in hosts:
+            raise HostNotAllowed(f"{request.url.scheme}://{request.url.host} not allowed")
+    return check
 
 
-def make_client(**kwargs) -> httpx.AsyncClient:
+def make_client(hosts: frozenset[str] = ALLOWED_HOSTS, **kwargs) -> httpx.AsyncClient:
     return httpx.AsyncClient(
         timeout=15.0,
         follow_redirects=False,
-        event_hooks={"request": [_check_host]},
+        event_hooks={"request": [_host_check(hosts)]},
         **kwargs,
     )
 
@@ -64,8 +67,8 @@ async def _throttle() -> None:
         _last = monotonic()
 
 
-async def _fetch(url: str) -> tuple:
-    async with make_client(transport=transport) as client:
+async def _fetch(url: str, hosts: frozenset[str]) -> tuple:
+    async with make_client(hosts, transport=transport) as client:
         for attempt in range(len(BACKOFF) + 1):
             await _throttle()
             try:
@@ -84,12 +87,12 @@ async def _fetch(url: str) -> tuple:
             return body, resp.headers.get("etag"), resp.headers.get("last-modified"), datetime.now(timezone.utc)
 
 
-async def get_json(url: str) -> tuple:
+async def get_json(url: str, hosts: frozenset[str] = ALLOWED_HOSTS) -> tuple:
     """(body|None, etag, last_modified, retrieved_at); caché por URL con TTL (D-11)."""
     hit = _cache.get(url)
     if hit and hit[0] > monotonic():
         return hit[1]
-    result = await _fetch(url)
+    result = await _fetch(url, hosts)
     now = monotonic()
     for k in [k for k, (exp, _) in _cache.items() if exp <= now]:
         del _cache[k]
