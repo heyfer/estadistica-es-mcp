@@ -1,0 +1,356 @@
+{
+  "url": "https://api.idescat.cat/taules/v2/pmh/446/477/com/data?lang=es&COM=99&SEX=TOTAL&_LAST_=3",
+  "retrieved_at": "2026-12-11T08:51:09.495Z",
+  "status": 200,
+  "etag": null,
+  "last_modified": null,
+  "body": {
+    "version": "2.0",
+    "class": "dataset",
+    "href": "https://api.idescat.cat/taules/v2/pmh/446/477/com/data?lang=es&COM=99&SEX=TOTAL&_LAST_=3",
+    "link": {
+      "describedby": [
+        {
+          "class": "dataset",
+          "href": "https://api.idescat.cat/taules/v2/pmh/446/477/com?lang=es",
+          "label": "Población a 1 de enero. Por sexo. Comarcas y Aran"
+        }
+      ],
+      "related": [
+        {
+          "class": "dataset",
+          "href": "https://api.idescat.cat/taules/v2/pmh/446/477/cat?lang=es",
+          "label": "Población a 1 de enero. Por sexo. Cataluña"
+        }
+      ]
+    },
+    "label": "Población a 1 de enero. Por sexo. Comarcas y Aran",
+    "note": [
+      "A partir de 2023 el Padró municipal d'habitants només ofereix la xifra de població dels municipis, les comarques i Aran i les províncies.\nLa xifra total de Catalunya s'ofereix a títol informatiu."
+    ],
+    "source": "Idescat, a partir del Padrón continuo del INE.",
+    "updated": "2026-12-07",
+    "id": [
+      "YEAR",
+      "COM",
+      "SEX",
+      "CONCEPT"
+    ],
+    "size": [
+      3,
+      44,
+      1,
+      1
+    ],
+    "role": {
+      "geo": [
+        "COM"
+      ],
+      "metric": [
+        "CONCEPT"
+      ],
+      "time": [
+        "YEAR"
+      ]
+    },
+    "dimension": {
+      "YEAR": {
+        "category": {
+          "index": [
+            "2024",
+            "2025",
+            "2026"
+          ],
+          "label": {
+            "2024": "2024",
+            "2025": "2025",
+            "2026": "2026"
+          }
+        },
+        "label": "año"
+      },
+      "COM": {
+        "category": {
+          "index": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "39",
+            "07",
+            "08",
+            "09",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "43",
+            "21",
+            "42",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "40",
+            "41",
+            "TOTAL"
+          ],
+          "label": {
+            "10": "Baix Empordà",
+            "11": "Baix Llobregat",
+            "12": "Baix Penedès",
+            "13": "Barcelonès",
+            "14": "Berguedà",
+            "15": "Cerdanya",
+            "16": "Conca de Barberà",
+            "17": "Garraf",
+            "18": "Garrigues",
+            "19": "Garrotxa",
+            "20": "Gironès",
+            "21": "Maresme",
+            "22": "Montsià",
+            "23": "Noguera",
+            "24": "Osona",
+            "25": "Pallars Jussà",
+            "26": "Pallars Sobirà",
+            "27": "Pla d'Urgell",
+            "28": "Pla de l'Estany",
+            "29": "Priorat",
+            "30": "Ribera d'Ebre",
+            "31": "Ripollès",
+            "32": "Segarra",
+            "33": "Segrià",
+            "34": "Selva",
+            "35": "Solsonès",
+            "36": "Tarragonès",
+            "37": "Terra Alta",
+            "38": "Urgell",
+            "39": "Aran",
+            "40": "Vallès Occidental",
+            "41": "Vallès Oriental",
+            "42": "Moianès",
+            "43": "Lluçanès",
+            "01": "Alt Camp",
+            "02": "Alt Empordà",
+            "03": "Alt Penedès",
+            "04": "Alt Urgell",
+            "05": "Alta Ribagorça",
+            "06": "Anoia",
+            "07": "Bages",
+            "08": "Baix Camp",
+            "09": "Baix Ebre",
+            "TOTAL": "Catalunya"
+          }
+        },
+        "label": "comarca o Aran",
+        "extension": {
+          "break": [
+            {
+              "time": "2024",
+              "id": "COM43C",
+              "label": "Comarcas vigentes en fecha 20/07/2023"
+            },
+            {
+              "time": "2026",
+              "id": "COM43D",
+              "label": "Comarcas vigentes en fecha 01/08/2025"
+            }
+          ]
+        }
+      },
+      "SEX": {
+        "category": {
+          "index": [
+            "TOTAL"
+          ],
+          "label": {
+            "TOTAL": "total"
+          }
+        },
+        "label": "sexo"
+      },
+      "CONCEPT": {
+        "category": {
+          "index": [
+            "POP"
+          ],
+          "label": {
+            "POP": "población"
+          },
+          "unit": {
+            "POP": {
+              "decimals": 0
+            }
+          }
+        },
+        "label": "concepto",
+        "extension": {
+          "%": [
+            "POP"
+          ]
+        }
+      }
+    },
+    "value": [
+      46338,
+      148856,
+      114215,
+      21214,
+      4002,
+      128199,
+      10565,
+      185973,
+      204369,
+      82004,
+      144112,
+      850605,
+      118595,
+      2369316,
+      41013,
+      20068,
+      20506,
+      161973,
+      19037,
+      62481,
+      206168,
+      5710,
+      474012,
+      14790,
+      71342,
+      39781,
+      164344,
+      13301,
+      7275,
+      38011,
+      33478,
+      9390,
+      22125,
+      25766,
+      22676,
+      217441,
+      185873,
+      15359,
+      275418,
+      11444,
+      38555,
+      961459,
+      427584,
+      8034743,
+      47051,
+      149894,
+      116160,
+      21482,
+      3999,
+      129689,
+      10662,
+      187977,
+      206986,
+      83594,
+      145131,
+      857985,
+      120977,
+      2416005,
+      41455,
+      20070,
+      20633,
+      164568,
+      19195,
+      63411,
+      209197,
+      5731,
+      478206,
+      14899,
+      72582,
+      39956,
+      166478,
+      13509,
+      7273,
+      38264,
+      33817,
+      9376,
+      22307,
+      25791,
+      22871,
+      220060,
+      188602,
+      15509,
+      279928,
+      11374,
+      39326,
+      972118,
+      432167,
+      8146265,
+      47538,
+      151836,
+      117943,
+      21867,
+      4095,
+      131120,
+      10888,
+      189641,
+      209920,
+      85153,
+      146969,
+      866230,
+      124038,
+      2424755,
+      41873,
+      20109,
+      20987,
+      167515,
+      19570,
+      63928,
+      211242,
+      5815,
+      482550,
+      15113,
+      73977,
+      40618,
+      170715,
+      13679,
+      7375,
+      38642,
+      34234,
+      9333,
+      22607,
+      25820,
+      23162,
+      223634,
+      190595,
+      15648,
+      284833,
+      11399,
+      39983,
+      982178,
+      434409,
+      8223536
+    ],
+    "extension": {
+      "source": [
+        "Idescat, a partir del Padrón continuo del INE."
+      ]
+    }
+  }
+}

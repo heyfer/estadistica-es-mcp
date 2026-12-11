@@ -14,7 +14,8 @@ def test_client_defaults():
     "https://evil.com/x",
     "http://servicios.ine.es/x",
     "https://servicios.ine.es@evil.com/",
-    "https://api.idescat.cat/x",  # D-08
+    "http://api.idescat.cat/x",
+    "https://www.idescat.cat/x",  # D-08: solo la API, no la web
 ])
 async def test_rejects(url):
     async with make_client() as c:
@@ -22,7 +23,7 @@ async def test_rejects(url):
             await c.get(url)
 
 
-async def test_allowed_host_passes():
-    url = "https://servicios.ine.es/x"
+@pytest.mark.parametrize("url", ["https://servicios.ine.es/x", "https://api.idescat.cat/x"])
+async def test_allowed_host_passes(url):
     async with make_client(transport=httpx.MockTransport(lambda r: httpx.Response(200))) as c:
         assert (await c.get(url)).status_code == 200

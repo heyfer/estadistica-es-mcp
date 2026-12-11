@@ -61,9 +61,18 @@ npx @modelcontextprotocol/inspector uv run estadistica-es-mcp
 | `ine_buscar_series(operacion, texto, incluir_bases_antiguas=False)` | Encontrar series de una operación por palabras de su nombre | No: solo `{cod, nombre}` |
 | `ine_serie(cod, ultimos=12)` | Últimas observaciones mensuales de una serie, más su frescura | Sí, en cada observación |
 | `ine_tabla(tabla, filtros, ultimos=12)` | Lo mismo para las series de una tabla que cumplan unos filtros | Sí, en cada observación |
+| `idescat_tabla(estadistica, nodo, tabla, geo, filtros, ultimos=3)` | Cifras de una tabla de Idescat (Cataluña), p. ej. `("pmh", "446", "477", "com", {"COM": "13", "SEX": "TOTAL"})` = población del Barcelonès | Sí, en cada observación, con `updated` de Idescat |
 | `variacion(a, b)` | Variación absoluta y porcentual entre dos observaciones de `ine_serie` | Sí: devuelve los recibos de las dos entradas, verificados contra la fuente |
 
 Cada respuesta con cifras incluye `freshness`: último periodo y `status` (`vigente` o `discontinuada`).
+
+### Recibos de Idescat (experimental)
+
+`idescat_tabla` lee la [API Taules v2](https://www.idescat.cat/dev/api/taules/) (JSON-stat 2.0) y pone en cada observación un recibo con `source: "Idescat"`, la `url` exacta, `retrieved_at`, `sha256` (RFC 8785 sobre `series`, `period`, `value`, `unit`, `status`) y `updated`, la fecha de última actualización que declara Idescat. `series` identifica la celda con sus dimensiones no temporales (`COM=13;SEX=TOTAL;CONCEPT=POP`) y `status` lleva el estado JSON-stat tal cual (p. ej. provisional).
+
+La API de Idescat **ignora en silencio** los códigos de filtro que no existen y devuelve la tabla sin filtrar (comprobado el 2026-12-11: `COM=99` da 200 con las 44 comarcas). El servidor comprueba cada filtro contra la respuesta y, si no se aplicó, falla con `INVALID_ARGUMENT` y la lista de códigos válidos en `allowed`.
+
+`verify` reconoce el origen del recibo: para Idescat vuelve a pedir la misma URL y, además de `MATCH`/`REVISED`/`GONE`, devuelve `receipt_updated` y `updated` para ver si Idescat actualizó la tabla entre medias.
 
 ## Ejemplo de recibo real
 
@@ -168,7 +177,8 @@ Los casos los confirma un humano contra la publicación oficial (D-19); los agen
 - `variacion` **no es una tasa oficial** (D-15): redondea a 3 decimales sobre los índices publicados; el INE calcula sus tasas sobre índices internos y las publica con 1 decimal. Ejemplo: índice IPC251852 de 2025-11 a 2025-12: `variacion` da 0,343; la tasa oficial (serie IPC251855) es 0,3.
 - `verify` puede dar `GONE`/`REVISED` por la ventana de `ultimos` o por revisiones (arriba).
 - Caché en memoria de 1 hora por URL (D-11).
-- Solo stdio. Depende de la disponibilidad de `servicios.ine.es`, el único host permitido.
+- Solo stdio. Depende de la disponibilidad de `servicios.ine.es` y `api.idescat.cat`, los únicos hosts permitidos.
+- `idescat_tabla`: un código por dimensión, hasta 200 cifras por llamada, los valores nulos (dato no disponible) se omiten y no hay frescura ni buscador de tablas (el MCP oficial de Idescat, `https://api.idescat.cat/mcp`, ya sirve para encontrarlas). `verify` aún no consulta la API de Rectificaciones de Idescat.
 - No hay aún modo de evaluación con LLM (D-19).
 - El servidor declara en sus `instructions` las dos cadenas de cita y el enlace al aviso legal, y la descripción de `variacion` indica la cita de dato procesado. Las salidas JSON no llevan la cita: la añade el agente (D-20).
 - Publicar en PyPI o en el registro MCP está pendiente y requiere confirmación explícita del usuario (principio 14).
@@ -186,6 +196,8 @@ Los datos proceden de la API Tempus del INE (`servicios.ine.es`). Según su [avi
 **Cómo citar la fecha.** Las cabeceras `last_modified`/`etag` del recibo no reflejan cuándo cambió el contenido, así que no las uses como fecha de actualización. Cita (a) el último periodo de la serie (`freshness.last_period`) y la fecha de consulta (`retrieved_at` del recibo), y (b), si la conoces, la fecha de publicación del INE según su [calendario oficial](https://www.ine.es/dynt3/Calendario/calenHTML.htm).
 
 Este proyecto es independiente: no es un producto del INE, no está afiliado, patrocinado ni respaldado por él.
+
+Los datos de Idescat siguen sus [condiciones de reutilización](https://www.idescat.cat/institut/web/): cita **"Fuente: Idescat."** (o **"Fuente: elaboración propia a partir de datos del Idescat."** si los transformas), indica la fecha de última actualización (`updated`), no alteres su sentido ni sugieras que Idescat respalda el uso. Este proyecto tampoco está afiliado a Idescat.
 
 ## Licencia
 
