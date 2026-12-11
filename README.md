@@ -167,7 +167,7 @@ La salida es `{"result", "source", "items": [...]}`, con un elemento por tabla y
 
 Seguridad: el fichero es no confiable. Solo se piden URLs `https` de `servicios.ine.es` (`DATOS_TABLA`) y `api.idescat.cat` (`/taules/v2/.../data`) que encajan con un patrón estricto; `api.idescat.cat` solo está permitido en `verify`, nunca en el servidor MCP.
 
-Límites: sin recibo, una respuesta del INE no se puede comprobar contra manipulación (solo contra la fuente), y la URL reconstruida asume los valores por defecto del servidor oficial. Idescat no devuelve fecha de consulta, así que `receipt_retrieved_at` es `null`. Los tests de Idescat usan un dataset sintético con la forma documentada en su OpenAPI; falta grabar una respuesta real.
+Límites: sin recibo, una respuesta del INE no se puede comprobar contra manipulación (solo contra la fuente), y la URL reconstruida asume los valores por defecto del servidor oficial. Idescat no devuelve fecha de consulta, así que `receipt_retrieved_at` es `null`. Los tests de Idescat usan una respuesta real grabada (pmh/446/477) y, para casos de forma poco comunes, un dataset sintético. Con `_LAST_`, cuando Idescat publica un año nuevo el más antiguo sale de la ventana y `verify` da `GONE`, igual que con `ultimos` en el INE.
 
 ## Resultados del golden set
 

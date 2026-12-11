@@ -1,8 +1,8 @@
 """Notario: verify sobre respuestas de los MCP oficiales del INE (es-ine/mcp) y de Idescat.
 
-INE: cuerpo real grabado (DATOS_TABLA/50902). Idescat: no hay fixture grabada (el proxy de
-desarrollo bloquea api.idescat.cat); el dataset es sintético, con la forma del ejemplo de la
-OpenAPI de la API de tablas v2 (href, updated, id, size, dimension, value, status).
+INE: cuerpo real grabado (DATOS_TABLA/50902). Idescat: respuesta real grabada el 2026-12-11
+(pmh/446/477, Barcelonès, 3 últimos años) y, para los casos de forma (índices en objeto,
+valores dispersos, status), un dataset sintético con la forma de la OpenAPI de tablas v2.
 """
 import json
 
@@ -14,6 +14,7 @@ from estadistica_es_mcp.notary import jcs_sha256
 
 INE_URL = "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/50902?nult=1&tip=A"
 REBUILT_URL = "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/50902?tv=3%3A84&nult=1&det=2&tip=A"
+IDESCAT_REAL_URL = "https://api.idescat.cat/taules/v2/pmh/446/477/com/data?lang=es&COM=13&SEX=TOTAL&_LAST_=3"
 IDESCAT_URL = "https://api.idescat.cat/taules/v2/censph/10/5975/com/data?lang=en&COM=01,02&SEX=F,M&YEAR=2021"
 
 
@@ -159,6 +160,23 @@ def test_mcp_call_tool_result_wrapper(tmp_path, capsys, net):
 
 
 # ------------------------------------------------------------- MCP de Idescat
+
+
+def test_idescat_real_response_match(tmp_path, capsys, net):
+    code, out, _ = run(tmp_path, capsys, net.load(IDESCAT_REAL_URL)["body"])
+    assert code == 0 and out["items"][0]["url"] == IDESCAT_REAL_URL
+    assert out["items"][0]["receipt_updated"] == "2026-12-07"
+    assert net.calls == [IDESCAT_REAL_URL]
+
+
+def test_idescat_real_response_revised(tmp_path, capsys, net):
+    original = net.load(IDESCAT_REAL_URL)["body"]
+    net.mutate(IDESCAT_REAL_URL, lambda b: b.update(value=[2369316, 2416005, 2425000], updated="2027-01-15"))
+    code, out, _ = run(tmp_path, capsys, original)
+    item = out["items"][0]
+    assert code == 1 and item["updated"] == "2027-01-15"
+    assert item["changed"] == [{"cell": {"YEAR": "2026", "COM": "13", "SEX": "TOTAL", "CONCEPT": "POP"},
+                                "receipt": {"value": 2424755}, "now": {"value": 2425000}}]
 
 
 def test_idescat_match(tmp_path, capsys, net):
