@@ -158,3 +158,30 @@ async def test_live_trap_series_tabla_redirects_301():
     with pytest.raises(http.UpstreamError) as e:  # prueba que no se siguen redirecciones
         await http.get_json("https://servicios.ine.es/wstempus/js/ES/SERIES_TABLA/50902?tip=M")
     assert e.value.status == 301
+
+
+# --- Idescat ---
+
+IDESCAT_URL = "https://api.idescat.cat/taules/v2/pmh/446/477/com/data?lang=es&COM=13&SEX=TOTAL&_LAST_=3"
+
+
+@pytest.mark.live
+async def test_live_idescat_shape():
+    body, *_ = await http.get_json(IDESCAT_URL)
+    assert_compatible(shape(_fixture(IDESCAT_URL)["body"]), shape(body))
+
+
+@pytest.mark.live
+async def test_live_idescat_tabla_receipt():
+    r = await _call("idescat_tabla", {"estadistica": "pmh", "nodo": "446", "tabla": "477", "geo": "com",
+                                      "filtros": {"COM": "13", "SEX": "TOTAL"}, "ultimos": 3})
+    assert not r.is_error, r.content
+    rc = r.structured_content["observations"][0]["receipt"]
+    assert rc["url"] == IDESCAT_URL and len(rc["sha256"]) == 64 and rc["updated"]
+
+
+@pytest.mark.live
+async def test_live_idescat_trap_unknown_code_is_silently_ignored():
+    # Si Idescat empieza a rechazar códigos desconocidos, la comprobación de filtros sigue valiendo, pero hay que saberlo.
+    body, *_ = await http.get_json(IDESCAT_URL.replace("COM=13", "COM=99"))
+    assert len(body["dimension"]["COM"]["category"]["index"]) > 1

@@ -2,7 +2,7 @@ import sys
 
 from mcp.server.mcpserver import MCPServer
 
-from . import derive, ine, ine_catalog
+from . import derive, idescat, ine, ine_catalog
 from .receipt import Observation
 
 # Literal estático (RN-09): nada dinámico entra aquí. Ver D-20.
@@ -14,7 +14,11 @@ INSTRUCTIONS = (
     '- de `variacion` (dato procesado): "Elaboración propia con datos extraídos del sitio web del INE: www.ine.es".\n'
     "Indica también el último periodo (`freshness.last_period`), la fecha de consulta (`retrieved_at` del recibo) y, "
     "si la conoces, la fecha de publicación del INE según su calendario oficial "
-    "(https://www.ine.es/dynt3/Calendario/calenHTML.htm); no uses `last_modified` ni `etag` como fecha de actualización."
+    "(https://www.ine.es/dynt3/Calendario/calenHTML.htm); no uses `last_modified` ni `etag` como fecha de actualización.\n"
+    "`idescat_tabla` da datos de Idescat (api.idescat.cat). Tampoco es un producto de Idescat ni está respaldado por él. "
+    "Condiciones de reutilización de Idescat (https://www.idescat.cat/institut/web/): cita "
+    '"Fuente: Idescat." (o "Fuente: elaboración propia a partir de datos del Idescat." si transformas la cifra) '
+    "e indica la fecha de última actualización (`updated`) y la de consulta (`retrieved_at`)."
 )
 
 mcp = MCPServer("estadistica-es-mcp", instructions=INSTRUCTIONS)
@@ -56,6 +60,21 @@ async def ine_tabla(tabla: str, filtros: dict[str, str], ultimos: int = 12) -> i
     permitidos (variables o valores); si los filtros dejan más de 10 series, afínalos. No calcules
     variaciones ni medias tú (RN-02). `freshness` es la de la peor serie: revisa su `status`."""
     return await ine.ine_tabla(tabla, filtros, ultimos)
+
+
+@mcp.tool()
+async def idescat_tabla(estadistica: str, nodo: str, tabla: str, geo: str, filtros: dict[str, str],
+                        ultimos: int = 3) -> idescat.IdescatResult:
+    """Devuelve cifras de una tabla de Idescat (estadística oficial de Cataluña) con recibo de procedencia
+    en cada observación (url exacta, sha256, retrieved_at y `updated`, la fecha de última actualización
+    según Idescat). La tabla se identifica como en la API Taules v2: `estadistica` (p. ej. "pmh"),
+    `nodo` ("446"), `tabla` ("477") y `geo` (división territorial: "cat", "prov", "com", "mun"...).
+    `filtros` es un dict {dimensión: código} (p. ej. {"COM": "13", "SEX": "TOTAL"}); si un código o
+    dimensión no existe falla con INVALID_ARGUMENT y `allowed` lista los válidos. `ultimos` (1-120)
+    son los últimos periodos. Úsala para leer cifras publicadas; no calcules variaciones ni medias tú
+    (RN-02). Cada observación trae `status` (p. ej. provisional) tal cual lo da Idescat: no lo omitas.
+    Cita "Fuente: Idescat." e indica `updated`."""
+    return await idescat.idescat_tabla(estadistica, nodo, tabla, geo, filtros, ultimos)
 
 
 @mcp.tool()

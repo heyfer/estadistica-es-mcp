@@ -30,3 +30,11 @@ async def test_variacion_description_says_processed_citation():
         d = {t.name: (t.description or "") for t in (await client.list_tools()).tools}
     assert cita in d["variacion"]
     assert cita not in d["ine_serie"] and cita not in d["ine_tabla"]
+
+
+async def test_instructions_cite_idescat_and_disclaim_endorsement():
+    async with Client(mcp) as client:
+        ins = client.instructions
+    for s in ('"Fuente: Idescat."', '"Fuente: elaboración propia a partir de datos del Idescat."',
+              "https://www.idescat.cat/institut/web/", "Tampoco es un producto de Idescat", "`updated`"):
+        assert s in ins

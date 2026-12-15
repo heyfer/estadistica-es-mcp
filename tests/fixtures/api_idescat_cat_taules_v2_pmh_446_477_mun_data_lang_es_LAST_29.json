@@ -1,0 +1,14 @@
+{
+  "url": "https://api.idescat.cat/taules/v2/pmh/446/477/mun/data?lang=es&_LAST_=29",
+  "retrieved_at": "2026-12-11T08:51:09.910Z",
+  "status": 416,
+  "etag": null,
+  "last_modified": null,
+  "body": {
+    "version": "2.0",
+    "class": "error",
+    "status": "416",
+    "id": "05",
+    "label": "Nombre màxim de dades superat. (es)"
+  }
+}

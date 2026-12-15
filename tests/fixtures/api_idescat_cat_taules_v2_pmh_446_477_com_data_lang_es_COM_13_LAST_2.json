@@ -1,0 +1,178 @@
+{
+  "url": "https://api.idescat.cat/taules/v2/pmh/446/477/com/data?lang=es&COM=13&_LAST_=2",
+  "retrieved_at": "2026-12-11T08:51:09.486Z",
+  "status": 200,
+  "etag": null,
+  "last_modified": null,
+  "body": {
+    "version": "2.0",
+    "class": "dataset",
+    "href": "https://api.idescat.cat/taules/v2/pmh/446/477/com/data?COM=13&_LAST_=2&lang=es",
+    "link": {
+      "describedby": [
+        {
+          "class": "dataset",
+          "href": "https://api.idescat.cat/taules/v2/pmh/446/477/com?lang=es",
+          "label": "Población a 1 de enero. Por sexo. Comarcas y Aran"
+        }
+      ],
+      "related": [
+        {
+          "class": "dataset",
+          "href": "https://api.idescat.cat/taules/v2/pmh/446/477/cat?lang=es",
+          "label": "Población a 1 de enero. Por sexo. Cataluña"
+        },
+        {
+          "class": "dataset",
+          "href": "https://api.idescat.cat/taules/v2/pmh/446/477/prov?lang=es",
+          "label": "Población a 1 de enero. Por sexo. Provincias"
+        },
+        {
+          "class": "dataset",
+          "href": "https://api.idescat.cat/taules/v2/pmh/446/477/at?lang=es",
+          "label": "Población a 1 de enero. Por sexo. Ámbitos del Plan territorial"
+        },
+        {
+          "class": "dataset",
+          "href": "https://api.idescat.cat/taules/v2/pmh/446/477/mun?lang=es",
+          "label": "Población a 1 de enero. Por sexo. Municipios"
+        },
+        {
+          "class": "dataset",
+          "href": "https://api.idescat.cat/taules/v2/pmh/446/477/ac?lang=es",
+          "label": "Población a 1 de enero. Por sexo. Por agrupaciones censales"
+        },
+        {
+          "class": "dataset",
+          "href": "https://api.idescat.cat/taules/v2/pmh/446/477/dis?lang=es",
+          "label": "Población a 1 de enero. Por sexo. Distritos censales"
+        },
+        {
+          "class": "dataset",
+          "href": "https://api.idescat.cat/taules/v2/pmh/446/477/sec?lang=es",
+          "label": "Población a 1 de enero. Por sexo. Secciones censales"
+        }
+      ]
+    },
+    "label": "Población a 1 de enero. Por sexo. Comarcas y Aran",
+    "note": [
+      "A partir de 2023 el Padró municipal d'habitants només ofereix la xifra de població dels municipis, les comarques i Aran i les províncies.\nLa xifra total de Catalunya s'ofereix a títol informatiu.",
+      "A partir del 2026, los datos se presentan según la distribución territorial vigente: 42 comarcas y la entidad territorial singular Aran. (Esta distribución territorial está establecida en varias leyes anteriores de organización territorial comarcal y en la Ley 7/2025, de 30 de julio, de cambio de adscripción comarcal y veguerial del municipio de Aiguafreda, que modifica territorialmente Osona y El Vallès Oriental).",
+      "El 2025, los datos se presentan según la distribución territorial vigente en ese momento: 42 comarcas y la entidad territorial singular Aran. (Esta distribución territorial está establecida en varias leyes anteriores de organización territorial comarcal; en la Ley 4/2023, de cambio de adscripción comarcal y veguerial de Biosca y Torà, que modifica territorialmente La Segarra y El Solsonès; y en la Ley 7/2023, de creación de El Lluçanès, a partir de la cual Sant Feliu Sasserra regresa a El Bages, por lo que modifica territorialmente El Bages y El Lluçanès)."
+    ],
+    "source": "Idescat, a partir del Padrón continuo del INE.",
+    "updated": "2026-12-07",
+    "id": [
+      "YEAR",
+      "COM",
+      "SEX",
+      "CONCEPT"
+    ],
+    "size": [
+      2,
+      1,
+      3,
+      1
+    ],
+    "role": {
+      "geo": [
+        "COM"
+      ],
+      "metric": [
+        "CONCEPT"
+      ],
+      "time": [
+        "YEAR"
+      ]
+    },
+    "dimension": {
+      "YEAR": {
+        "category": {
+          "index": [
+            "2025",
+            "2026"
+          ],
+          "label": {
+            "2025": "2025",
+            "2026": "2026"
+          }
+        },
+        "label": "año"
+      },
+      "COM": {
+        "category": {
+          "index": [
+            "13"
+          ],
+          "label": {
+            "13": "Barcelonès"
+          }
+        },
+        "label": "comarca o Aran",
+        "extension": {
+          "break": [
+            {
+              "time": "2025",
+              "id": "COM43C",
+              "label": "Comarcas vigentes en fecha 20/07/2023"
+            },
+            {
+              "time": "2026",
+              "id": "COM43D",
+              "label": "Comarcas vigentes en fecha 01/08/2025"
+            }
+          ]
+        }
+      },
+      "SEX": {
+        "category": {
+          "index": [
+            "M",
+            "F",
+            "TOTAL"
+          ],
+          "label": {
+            "M": "hombres",
+            "F": "mujeres",
+            "TOTAL": "total"
+          }
+        },
+        "label": "sexo"
+      },
+      "CONCEPT": {
+        "category": {
+          "index": [
+            "POP"
+          ],
+          "label": {
+            "POP": "población"
+          },
+          "unit": {
+            "POP": {
+              "decimals": 0
+            }
+          }
+        },
+        "label": "concepto",
+        "extension": {
+          "%": [
+            "POP"
+          ]
+        }
+      }
+    },
+    "value": [
+      1166071,
+      1249934,
+      2416005,
+      1175086,
+      1249669,
+      2424755
+    ],
+    "extension": {
+      "source": [
+        "Idescat, a partir del Padrón continuo del INE."
+      ]
+    }
+  }
+}

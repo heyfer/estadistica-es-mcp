@@ -1,0 +1,14 @@
+{
+  "url": "https://api.idescat.cat/taules/v2/pmh/446/477/zzz/data?lang=es&_LAST_=3",
+  "retrieved_at": "2026-12-11T08:51:09.517Z",
+  "status": 400,
+  "etag": null,
+  "last_modified": null,
+  "body": {
+    "version": "2.0",
+    "class": "error",
+    "status": "400",
+    "id": "04",
+    "label": "Identificador de divisió territorial incorrecte. (es)"
+  }
+}

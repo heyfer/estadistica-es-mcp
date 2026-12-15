@@ -4,8 +4,9 @@ from datetime import datetime, timezone
 
 import httpx
 
-ALLOWED_HOSTS = frozenset({"servicios.ine.es"})  # D-08: el servidor MCP solo habla con el INE
-NOTARY_HOSTS = frozenset({"servicios.ine.es", "api.idescat.cat"})  # solo el CLI verify (notario)
+ALLOWED_HOSTS = frozenset({"servicios.ine.es", "api.idescat.cat"})  # D-08: INE + Idescat (idescat_tabla)
+NOTARY_HOSTS = ALLOWED_HOSTS  # el CLI verify (notario) consulta los mismos hosts
+SOURCE_NAMES = {"servicios.ine.es": "INE", "api.idescat.cat": "Idescat"}  # para mensajes fijos
 
 
 class HostNotAllowed(ValueError):
@@ -34,7 +35,7 @@ transport: httpx.AsyncBaseTransport | None = None  # los tests inyectan un MockT
 
 
 class UpstreamError(Exception):
-    """Fallo del INE; el mensaje sale de plantillas fijas, nunca del texto remoto (A3/RN-09)."""
+    """Fallo de la fuente (INE o Idescat); el mensaje sale de plantillas fijas, nunca del texto remoto (A3/RN-09)."""
 
     def __init__(self, message: str, status: int | None = None):
         super().__init__(message)
@@ -68,22 +69,23 @@ async def _throttle() -> None:
 
 
 async def _fetch(url: str, hosts: frozenset[str]) -> tuple:
+    name = SOURCE_NAMES.get(httpx.URL(url).host, "fuente")
     async with make_client(hosts, transport=transport) as client:
         for attempt in range(len(BACKOFF) + 1):
             await _throttle()
             try:
                 resp = await client.get(url)
             except (HostNotAllowed, httpx.HTTPError):  # incluye DecodingError
-                raise UpstreamError("INE no disponible (error de red)") from None
+                raise UpstreamError(f"{name} no disponible (error de red)") from None
             if resp.status_code >= 500 and attempt < len(BACKOFF):
                 await sleep(BACKOFF[attempt])
                 continue
             if resp.status_code != 200:
-                raise UpstreamError(f"INE no disponible (HTTP {resp.status_code})", resp.status_code)
+                raise UpstreamError(f"{name} no disponible (HTTP {resp.status_code})", resp.status_code)
             try:
                 body = resp.json() if resp.content.strip() else None
             except ValueError:
-                raise UpstreamError("respuesta del INE no es JSON") from None
+                raise UpstreamError(f"respuesta de {name} no es JSON") from None
             return body, resp.headers.get("etag"), resp.headers.get("last-modified"), datetime.now(timezone.utc)
 
 

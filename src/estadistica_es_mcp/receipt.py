@@ -25,6 +25,31 @@ class Observation(BaseModel):
     receipt: Receipt
 
 
+class IdescatReceipt(BaseModel):
+    source: Literal["Idescat"]
+    url: str
+    retrieved_at: datetime  # UTC
+    sha256: str  # RFC 8785 de las observaciones normalizadas (IDESCAT_FIELDS)
+    updated: str | None  # campo JSON-stat `updated`: última actualización según Idescat
+
+
+class IdescatObservation(BaseModel):
+    series: str  # dimensiones no temporales "DIM=código;..." en el orden de la tabla
+    label: str
+    period: str = Field(pattern=r"^[A-Za-z0-9_-]{1,30}$")  # código de la categoría temporal tal cual ("2026")
+    value: float = Field(strict=True)
+    unit: str | None  # código de la categoría métrica (p. ej. "POP"), si la tabla tiene métrica
+    status: str | None  # estado JSON-stat de la celda (p. ej. provisional), tal cual
+    receipt: IdescatReceipt
+
+
+class IdescatResult(BaseModel):
+    table: str  # título de la tabla según Idescat
+    source: str | None  # texto `source` de Idescat (p. ej. "Idescat, a partir del Padrón continuo del INE.")
+    updated: str | None
+    observations: list[IdescatObservation]
+
+
 class Freshness(BaseModel):
     last_period: str
     periodicity: Literal["M", "Q", "A", "other"]
@@ -43,9 +68,13 @@ class ErrorBody(BaseModel):
     allowed: list[str] | None = None  # D-14: valores permitidos como datos, fuera de `message`
 
 
-def canonical_sha256(observations: list[dict]) -> str:
+INE_FIELDS = ("series", "period", "value", "unit", "data_type")
+IDESCAT_FIELDS = ("series", "period", "value", "unit", "status")
+
+
+def canonical_sha256(observations: list[dict], fields: tuple[str, ...] = INE_FIELDS) -> str:
     rows = sorted(
-        ({k: o[k] for k in ("series", "period", "value", "unit", "data_type")} for o in observations),
+        ({k: o[k] for k in fields} for o in observations),
         key=lambda o: (o["series"], o["period"]),
     )
     return hashlib.sha256(rfc8785.dumps(rows)).hexdigest()
