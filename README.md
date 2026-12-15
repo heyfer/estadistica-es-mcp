@@ -18,10 +18,10 @@ Cualquiera puede comprobar un recibo sin arrancar el servidor: `uv run estadisti
 
 ## Instalación y arranque
 
-Requisitos: Python 3.12+ y [uv](https://docs.astral.sh/uv/). El repositorio es privado y el paquete **no está publicado en PyPI** ni en el registro MCP: se usa desde un clon local.
+Requisitos: Python 3.12+ y [uv](https://docs.astral.sh/uv/). El paquete **no está publicado en PyPI** ni en el registro MCP: se usa desde un clon local.
 
 ```bash
-git clone <url-del-repo> estadistica-es-mcp && cd estadistica-es-mcp
+git clone https://github.com/heyfer/estadistica-es-mcp && cd estadistica-es-mcp
 uv sync
 uv run estadistica-es-mcp            # servidor MCP por stdio
 ```
